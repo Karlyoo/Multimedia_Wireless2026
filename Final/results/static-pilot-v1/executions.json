@@ -1,0 +1,80 @@
+[
+  {
+    "seed": 20261109,
+    "order": "forward",
+    "command": [
+      "/tmp/final-static-tg4_bis4/static-map",
+      "--seed=20261109",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/static-pilot-v1/forward.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/static-pilot-v1/seed-20261109-forward"
+    ],
+    "returncode": 0,
+    "seconds": 0.03863411402562633,
+    "sha256": "0ee66b1030c98a8053733f22c443de264f747415f404bb9bd761ef08862a7832"
+  },
+  {
+    "seed": 20261109,
+    "order": "reverse",
+    "command": [
+      "/tmp/final-static-tg4_bis4/static-map",
+      "--seed=20261109",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/static-pilot-v1/reverse.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/static-pilot-v1/seed-20261109-reverse"
+    ],
+    "returncode": 0,
+    "seconds": 0.04192549898289144,
+    "sha256": "3a92ac1d928a50d43ecc398032165542497179fcb250a83678032fbd8caddafd"
+  },
+  {
+    "seed": 1997546382,
+    "order": "forward",
+    "command": [
+      "/tmp/final-static-tg4_bis4/static-map",
+      "--seed=1997546382",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/static-pilot-v1/forward.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/static-pilot-v1/seed-1997546382-forward"
+    ],
+    "returncode": 0,
+    "seconds": 0.03635556800873019,
+    "sha256": "34565bb37c0258702e920836e9e83da36fdba1de9348d626427aa6247f2995fc"
+  },
+  {
+    "seed": 1997546382,
+    "order": "reverse",
+    "command": [
+      "/tmp/final-static-tg4_bis4/static-map",
+      "--seed=1997546382",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/static-pilot-v1/reverse.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/static-pilot-v1/seed-1997546382-reverse"
+    ],
+    "returncode": 0,
+    "seconds": 0.037779718986712396,
+    "sha256": "49affb24f423d9f8c03a4ddc76fa7716203cc51d670ca197abf1bb0f0c093c67"
+  },
+  {
+    "seed": 218629499,
+    "order": "forward",
+    "command": [
+      "/tmp/final-static-tg4_bis4/static-map",
+      "--seed=218629499",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/static-pilot-v1/forward.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/static-pilot-v1/seed-218629499-forward"
+    ],
+    "returncode": 0,
+    "seconds": 0.07309978001285344,
+    "sha256": "9373ccdf8088604ed56a15eab400d6fc4a52e65d64f4fa2c721c7f21b4cfb740"
+  },
+  {
+    "seed": 218629499,
+    "order": "reverse",
+    "command": [
+      "/tmp/final-static-tg4_bis4/static-map",
+      "--seed=218629499",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/static-pilot-v1/reverse.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/static-pilot-v1/seed-218629499-reverse"
+    ],
+    "returncode": 0,
+    "seconds": 0.06822009998722933,
+    "sha256": "20dbb2a75924ce1f72a8ebe3ca8ae50fd09dc717c6497d170e7dc8182d91bd9e"
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "name": "stationary-run-1",
+    "route": "stationary",
+    "run": 1,
+    "repeat": false,
+    "command": [
+      "/tmp/final-consistency-2rsshb61/consistency-pilot",
+      "--route=stationary",
+      "--run=1",
+      "--output=Final/results/stationary-control-v1/stationary-run-1"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.06170798098901287,
+    "sha256": {
+      ".bin": "eaf88ecb86f37667ab7f6f6e635a62e77e25447e55855afc110cfec85c07ea39",
+      ".csv": "d6060668e6ad07a3712735bd8f7ee8193ec7b5b8448407f16d5ce48c8128bb35"
+    }
+  },
+  {
+    "name": "stationary-run-2",
+    "route": "stationary",
+    "run": 2,
+    "repeat": false,
+    "command": [
+      "/tmp/final-consistency-2rsshb61/consistency-pilot",
+      "--route=stationary",
+      "--run=2",
+      "--output=Final/results/stationary-control-v1/stationary-run-2"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.05884052498731762,
+    "sha256": {
+      ".bin": "eb607ed65dd04b5f0a064a5feca07a7abb4096510c365bc2487389f75d059c79",
+      ".csv": "d6060668e6ad07a3712735bd8f7ee8193ec7b5b8448407f16d5ce48c8128bb35"
+    }
+  },
+  {
+    "name": "stationary-run-3",
+    "route": "stationary",
+    "run": 3,
+    "repeat": false,
+    "command": [
+      "/tmp/final-consistency-2rsshb61/consistency-pilot",
+      "--route=stationary",
+      "--run=3",
+      "--output=Final/results/stationary-control-v1/stationary-run-3"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.10109272299450822,
+    "sha256": {
+      ".bin": "d61135be66455be472f7e7d8656334be987f2024653a36f4e0f3501f09a90891",
+      ".csv": "575ede9785688db5e33f20526b530d89733e284820ef5aef2f17208cda055731"
+    }
+  },
+  {
+    "name": "stationary-run-1-repeat",
+    "route": "stationary",
+    "run": 1,
+    "repeat": true,
+    "command": [
+      "/tmp/final-consistency-2rsshb61/consistency-pilot",
+      "--route=stationary",
+      "--run=1",
+      "--output=Final/results/stationary-control-v1/stationary-run-1-repeat"
+    ],
+    "returncode": 0,
+    "wall_seconds": 0.05861482399632223,
+    "sha256": {
+      ".bin": "eaf88ecb86f37667ab7f6f6e635a62e77e25447e55855afc110cfec85c07ea39",
+      ".csv": "d6060668e6ad07a3712735bd8f7ee8193ec7b5b8448407f16d5ce48c8128bb35"
+    }
+  }
+]

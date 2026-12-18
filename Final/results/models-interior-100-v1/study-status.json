@@ -1,0 +1,9 @@
+{
+  "stage": "paused_by_user",
+  "completed_tasks": 80,
+  "total_tasks": 100,
+  "training_stopped": true,
+  "monitor_stopped": true,
+  "reason": "User requested stopping before going home",
+  "resume": "Import verified completed tasks into a new output directory with --reuse-completed-from models-interior-100-v1; train missing tasks only."
+}

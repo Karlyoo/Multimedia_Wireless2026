@@ -1,0 +1,16 @@
+[
+  {
+    "name": "xy-run-1",
+    "route": "xy",
+    "run": 1,
+    "repeat": false,
+    "command": [
+      "/tmp/final-consistency-fgif3uew/consistency-pilot",
+      "--route=xy",
+      "--run=1",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/consistency-v1/xy-run-1"
+    ],
+    "returncode": -6,
+    "wall_seconds": 0.07962073301314376
+  }
+]

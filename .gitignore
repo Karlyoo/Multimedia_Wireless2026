@@ -1,0 +1,11 @@
+Final/**/__pycache__/
+Final/**/*.pyc
+Final/results/**/*.bin
+Final/results/**/*.pt
+Final/results/**/*.joblib
+Final/results/**/*.npz
+!Final/results/**/predictions.npz
+!Final/results/**/splits.npz
+!Final/results/**/splits-and-oof.npz
+Final/results/**/*.log
+!Final/results/consistency-v1/xy-run-1.log

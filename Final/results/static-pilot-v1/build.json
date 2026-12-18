@@ -1,0 +1,36 @@
+{
+  "source_sha256": "d18c8ec34a4df08fc8329f4def024f689723d5e4f14867ab831b39747ca43c39",
+  "compile_command": [
+    "/usr/bin/g++-12",
+    "-B/usr/bin/",
+    "-std=c++23",
+    "-O2",
+    "-DNS3_ASSERT_ENABLE",
+    "-DNS3_LOG_ENABLE",
+    "-I/home/karl/projects/ns-3.48-nr/build/include",
+    "-I/usr/include/eigen3",
+    "/home/karl/mw2026/Multimedia_Wireless2026/Final/src/static-map.cc",
+    "-L/home/karl/projects/ns-3.48-nr/build/lib",
+    "-Wl,-rpath,/home/karl/projects/ns-3.48-nr/build/lib",
+    "-Wl,-rpath-link,/usr/lib/x86_64-linux-gnu",
+    "-lns3.48-spectrum-default",
+    "-lns3.48-propagation-default",
+    "-lns3.48-mobility-default",
+    "-lns3.48-network-default",
+    "-lns3.48-antenna-default",
+    "-lns3.48-core-default",
+    "-o",
+    "/tmp/final-static-tg4_bis4/static-map"
+  ],
+  "executable_sha256": "98dce81208bc2b30b773ad79aa963adf2629b4ea6c1e6652dfdb2a097f1dbb5f",
+  "ns3_revision": "d2add90b452d600cfb4859baed8e9ea633519447",
+  "ns3_dirty": "?? .deps/\n?? .tools/\n?? .venv/\n",
+  "libraries": {
+    "spectrum": "ad03b6d2a2f1ed86579653b9fa54224ee11ce8eb1bd128a88c15944197f554f7",
+    "propagation": "94952f1d39a7d8a92a6345d05e5596977268e86f55303c123f8b5557390479b1",
+    "mobility": "63866fc6d8cec2ddc2df39e01759604f68b6e90d8ff4df3b772145c1067f8e72",
+    "network": "1a7b51b6befbe75264c83ab852b7809472e719f4c8b34399a01820d8e031316c",
+    "antenna": "61d50a95d8aac466151ce01010a56b068516e95db52368e7c356945124a60bee",
+    "core": "a6db0158debf48d23f06daba1b6da9af3a8e3e5711ab69ccfcfbaf95bf2cdb18"
+  }
+}

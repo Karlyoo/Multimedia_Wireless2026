@@ -1,0 +1,145 @@
+{
+  "formal_complete": false,
+  "summaries": [
+    {
+      "case": "interior-025",
+      "fraction": 0.25,
+      "train": 188,
+      "environments": 1,
+      "models": {
+        "rf": {
+          "mean": {
+            "mean": 0.42025437556788087,
+            "std": 0
+          },
+          "median": {
+            "mean": 0.42461386639928883,
+            "std": 0
+          },
+          "rmse": {
+            "mean": 0.4360942966289246,
+            "std": 0
+          },
+          "p90": {
+            "mean": 0.5802403258066082,
+            "std": 0
+          },
+          "within_05": {
+            "mean": 0.7615384615384615,
+            "std": 0
+          },
+          "within_1": {
+            "mean": 1.0,
+            "std": 0
+          }
+        },
+        "mlp": {
+          "mean": {
+            "mean": 0.5869242871342563,
+            "std": 0
+          },
+          "median": {
+            "mean": 0.6358353362734317,
+            "std": 0
+          },
+          "rmse": {
+            "mean": 0.6123288572245941,
+            "std": 0
+          },
+          "p90": {
+            "mean": 0.751201863360062,
+            "std": 0
+          },
+          "within_05": {
+            "mean": 0.2230769230769231,
+            "std": 0
+          },
+          "within_1": {
+            "mean": 1.0,
+            "std": 0
+          }
+        }
+      },
+      "mlp_minus_rf": {
+        "mean": 0.1666699115663754,
+        "bootstrap_95_ci": [
+          0.1666699115663754,
+          0.1666699115663754
+        ],
+        "improved_environments": 0
+      }
+    },
+    {
+      "case": "topedge-100",
+      "fraction": 1.0,
+      "train": 654,
+      "environments": 1,
+      "models": {
+        "rf": {
+          "mean": {
+            "mean": 1.0870620026922575,
+            "std": 0
+          },
+          "median": {
+            "mean": 1.0815132385062267,
+            "std": 0
+          },
+          "rmse": {
+            "mean": 1.135360566668028,
+            "std": 0
+          },
+          "p90": {
+            "mean": 1.5280251782182763,
+            "std": 0
+          },
+          "within_05": {
+            "mean": 0.015503875968992248,
+            "std": 0
+          },
+          "within_1": {
+            "mean": 0.43023255813953487,
+            "std": 0
+          }
+        },
+        "mlp": {
+          "mean": {
+            "mean": 0.6633469398460395,
+            "std": 0
+          },
+          "median": {
+            "mean": 0.6212340769911675,
+            "std": 0
+          },
+          "rmse": {
+            "mean": 0.7389835404992054,
+            "std": 0
+          },
+          "p90": {
+            "mean": 1.1311599187631887,
+            "std": 0
+          },
+          "within_05": {
+            "mean": 0.37209302325581395,
+            "std": 0
+          },
+          "within_1": {
+            "mean": 0.8372093023255814,
+            "std": 0
+          }
+        }
+      },
+      "mlp_minus_rf": {
+        "mean": -0.42371506284621796,
+        "bootstrap_95_ci": [
+          -0.42371506284621796,
+          -0.42371506284621796
+        ],
+        "improved_environments": 1
+      }
+    }
+  ],
+  "bootstrap_unit": "paired environment means",
+  "bootstrap_replicates": 10000,
+  "bootstrap_seed": 20261218,
+  "notes": "Fixed epoch budget implies different optimizer-update counts as training fraction changes"
+}

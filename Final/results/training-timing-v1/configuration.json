@@ -1,0 +1,56 @@
+{
+  "maps": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/map-timing-v1",
+  "map_configuration_sha256": "bec015c30545e16d4f33883cb003cfbac536858fdae37b47913be2d7da6b9998",
+  "environments": 1,
+  "splits": [
+    "grouped"
+  ],
+  "model_seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "assignment": "cycle model seed by environment, shared between methods; not independent training-only variance estimation",
+  "max_epochs": 10,
+  "early_stopping_patience": 15,
+  "batch_size": 64,
+  "learning_rate": 0.0002,
+  "decay": {
+    "every_epochs": 10,
+    "factor": 0.8
+  },
+  "torch_threads_per_worker": 1,
+  "forest": {
+    "trees": 100,
+    "max_depth": 12,
+    "min_samples_split": 20
+  },
+  "oof": "GroupKFold(3) on training-only 1.05 by 0.625 m spatial tiles, fold-local preprocessing",
+  "feature_scaling": "train-only StandardScaler; no PCA",
+  "activation": "LeakyReLU(.01)",
+  "hidden_widths": [
+    1024,
+    1024,
+    1024,
+    1024,
+    512,
+    128,
+    32
+  ],
+  "output": 2,
+  "loss": "MSE",
+  "split_seed": 201,
+  "spatial_buffer_m": 0.1,
+  "pilot": true,
+  "source_sha256": "fa483f9c68fb86f9b5a0793063621d6febc3d2c5321afd414fcd836bec044dae",
+  "python": "3.10.12",
+  "numpy": "1.24.4",
+  "torch": "2.9.1+cu128",
+  "sklearn": "1.7.2",
+  "cpu": "x86_64",
+  "cpu_count": 16,
+  "workers": 1,
+  "latency_note": "Feature preprocessing and radio pipeline excluded; concurrent CPU load may affect timings"
+}

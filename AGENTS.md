@@ -6,6 +6,8 @@ Apply the BMW Lab global instructions supplied to the agent. This file records r
 
 This is the Multimedia Wireless Networks coursework repository. README.md indexes the submissions. A1–A3 contain earlier coursework; A4 contains ns-3 channel reproduction experiments and their presentation.
 
+Final/ contains the simulation-only RF/direct-MLP/residual-hybrid localization study. Its approved experiment configuration is Final/PRD.md; preserve paired simulation seeds, split/OOF boundaries and the distinction between the evolving channel scan and the declared static statistical surrogate.
+
 ## Conventions
 
 - Preserve earlier coursework and external ns-3 installations.

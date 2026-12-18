@@ -1,0 +1,35 @@
+{
+  "passed": true,
+  "pages": 1,
+  "repository_parent": "29ab74bee6e7326f74fd36f80f1911aee2fc717e",
+  "final_experiment_commit": "pending; Final sources uncommitted",
+  "fields": [
+    "CLAIM",
+    "PROBLEM",
+    "METRIC",
+    "BASELINE",
+    "CHANGE",
+    "EVIDENCE",
+    "LIMIT",
+    "AI USE"
+  ],
+  "source_line_anchors": {
+    "mlp": 49,
+    "rf": 118
+  },
+  "sha256": {
+    "src/build-claim-sheet.py": "a62fd185b5805e7417fd8458d4a92c8b994b52c872e6e7ece1c18f7d8823ec0f",
+    "src/train-models.py": "2fd919d0c92f49a2b9d9a6adfdf09246052a25905842c7139b097dc2e94e7b0e",
+    "src/analyze-results.py": "5cf96956483f89306c57ad028bd42866f0e15f828b4e308c93db6bcbf35b07b3",
+    "config/simulation-seeds.json": "715ff4f7334c3535c22f600343c94dfd64373a7c54e7b70e4c9ced79745069f9",
+    "results/models-edge-100-v1/error-cdf.png": "8bff57b433ebdd45755402fe2bcabe04efe8b47158311f1b972112aba8bf4e33",
+    "results/models-edge-100-v1/summary.json": "c23526364c5bc49e9370c74775c258a8a6f8558a4358606d118fa11837e0254b",
+    "results/models-edge-100-v1/configuration.json": "4b32190542eaed87fb2684465ad2aeda1914f35aac90ca7d505e0901a31bb252",
+    "results/sweep-100-v1/protocol.json": "de73655e54f1bc6141bc4986f23ce4b0652b5140adc00eb8bebb6330a061d2ec",
+    "results/sweep-100-v1/summary.json": "010791f263ff9cb8c023bb5e372d3a74663a9442a60c522bd25fe7687b56fbbf",
+    "results/sweep-100-v1/training-fraction-sweep.png": "ff64f97cc0ac10788736a9eec3bdeb5b014ccdbab2e4971ec694b458b124350d",
+    "results/sweep-100-v1/topedge-result.png": "96b7a21df424e378b4d2d2b8e940c07e84f5d181f32e65324b6a661dc5c5493a",
+    "claim_sheet.md": "366a0f60ab894ccff67b0dfd1c43e18a6997e8d47af4411e0657f38107b4ee77",
+    "claim_sheet.pdf": "2a65d32cbaadedd70afd9a2be40f151e09fa27ff9c59379604021ab71f2a005c"
+  }
+}

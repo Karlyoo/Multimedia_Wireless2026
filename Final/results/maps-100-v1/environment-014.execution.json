@@ -1,0 +1,25 @@
+{
+  "environment": 14,
+  "seed": 561986342,
+  "command": [
+    "/tmp/final-static-pfg7b9ot/static-map",
+    "--seed=561986342",
+    "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+    "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-014"
+  ],
+  "returncode": 0,
+  "seconds": 3.7808115289954003,
+  "raw_sha256": "1caffef293a22fd95c5a7d44911e146a542b2db874b869d6e966a91c6af7455f",
+  "feature_sha256": "b69555b36c0f81de1ac4786557081ad0a253c2a4caf35a7dbbf669ee52b98814",
+  "checks": {
+    "seed": 561986342,
+    "run": 1,
+    "positions": 1118,
+    "antennas": 32,
+    "tones": 100,
+    "spectrum_checks": 3,
+    "max_spectrum_error": 0
+  },
+  "feature_generation_seconds": 4.218886968999868,
+  "raw_bytes": 57241600
+}

@@ -1,0 +1,53 @@
+{
+  "origin_configuration_sha256": "93a0dc2162cf3fac4c56269b2acd598c63006097fcb26ed4ed2c3520587face9",
+  "tasks": [
+    {
+      "environment": 1,
+      "split": "edge",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-001-edge-model-101",
+      "original_result_sha256": "1dda3227050aa7beea5ba57a7b3e40aaa5eca03d6544a0b805827affea1d6466"
+    },
+    {
+      "environment": 2,
+      "split": "edge",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-002-edge-model-102",
+      "original_result_sha256": "3e84c6ad64bb7eac21139faf351a18756df5cf34a6431d4cef430c1ef7ea9bfb"
+    },
+    {
+      "environment": 3,
+      "split": "edge",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-003-edge-model-103",
+      "original_result_sha256": "f2acbb794ab2283ef7128e54a9d329b5e7544e03115d49e78ad74052a999ea69"
+    },
+    {
+      "environment": 4,
+      "split": "edge",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-004-edge-model-104",
+      "original_result_sha256": "82360e202140de9f3b015851aaa52893ca4e09553d9a0e3201fc5ae399ba1fdb"
+    },
+    {
+      "environment": 5,
+      "split": "edge",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-005-edge-model-105",
+      "original_result_sha256": "2646a460de0bd1d0a1eb29fe9c628e4024179b882981a34ab8307b6917dcab84"
+    },
+    {
+      "environment": 6,
+      "split": "edge",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-006-edge-model-101",
+      "original_result_sha256": "87b3656d01f26fc7c466a8e440c76c3d6f353643d05212dbdc389cdbc1118a0e"
+    },
+    {
+      "environment": 7,
+      "split": "edge",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-007-edge-model-102",
+      "original_result_sha256": "048dd8e5dcac8d6e91f294060c4f91fd6fec057a6445ba2de99c69b464f7d0b2"
+    },
+    {
+      "environment": 8,
+      "split": "edge",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-008-edge-model-103",
+      "original_result_sha256": "36a4211d67cea67ae0e4420bd00afc10a002b7b7f9e754f82ad91bca9bd8d19f"
+    }
+  ]
+}

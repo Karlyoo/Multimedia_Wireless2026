@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "formal_complete": false,
+  "tasks_verified": 2,
+  "protocol_and_nested_subsets_pass": true,
+  "frozen_interior_test_validation_pass": true,
+  "input_and_artifact_hashes_pass": true,
+  "full_data_reuse_identical": true,
+  "finite_metrics_recomputed": true,
+  "checkpoint_cases": 2,
+  "source_sha256": "45511d74b0391c4e9f84c4c47464cc2297a3985b17656c7ef5375663a587a8bc"
+}

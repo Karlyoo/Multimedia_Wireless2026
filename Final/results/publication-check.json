@@ -1,0 +1,14 @@
+{
+  "passed": true,
+  "selected_files": 4623,
+  "selected_bytes": 22715834,
+  "snapshot": "/tmp/final-publication-review-5cehw4g5",
+  "csv_bytes_preserved": true,
+  "large_local_artifacts_excluded": true,
+  "checks": [
+    "report consistency",
+    "presentation numerical/source/font/PDF checks",
+    "700 paired saved-prediction tasks"
+  ],
+  "scope": "Only staged-file snapshot; does not verify excluded raw-channel arrays or trained checkpoints"
+}

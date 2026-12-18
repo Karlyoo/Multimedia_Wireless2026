@@ -1,0 +1,29 @@
+{
+  "source_sha256": "520dfe81cf5cdaf8b00c98d8e2c63106f75f79692f740b48358bf47bd50f47f5",
+  "splits": [
+    {
+      "split": "interior",
+      "environment": 1,
+      "split_artifact_sha256": "d0575235543f045f6b83a29744a373593d6bb09e2fc855a32f4f43b9bc0fbcae",
+      "counts": {
+        "train": 754,
+        "validation": 188,
+        "test": 130,
+        "excluded": 46
+      }
+    },
+    {
+      "split": "edge",
+      "environment": 1,
+      "split_artifact_sha256": "14a9f4e3b0f5b2b96f9678fdd02a64ecb758d7c3a957b5aa41d81f7f65863d8c",
+      "counts": {
+        "train": 687,
+        "validation": 171,
+        "test": 234,
+        "excluded": 26
+      }
+    }
+  ],
+  "geometry_checks": "Environment 1 partitions equal environments 25/50/75/100",
+  "image_sha256": "16e2af5d9a0a29f5fbfa238f01263af02532012fe176e02f45a280d3fae45c55"
+}

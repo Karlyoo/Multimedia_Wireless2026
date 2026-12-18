@@ -1,0 +1,25 @@
+{
+  "template_sha256": "7575974984137e67182e89388e9875397c568c76bb359ca5b22e1986660ab941",
+  "renderer_sha256": "5ee640ced9bb7ba1f359b6be60f7236d200d426fea4058bb28fcadf7833942b7",
+  "studies": [
+    {
+      "split": "Interior",
+      "summary_sha256": "3b9ee71a847bc26c970ccf560db7914d59ee9031e44ff995b07913b934a61709",
+      "verification_sha256": "b1470223368be6468be3fa142b5002bfc535db6ace0a213228957ba903c4f0a2",
+      "checkpoint_sha256": "d385dc5286d321b02efe148c42e4e0cd7d66324309b6be6ca87a1279f0d43923"
+    },
+    {
+      "split": "Edge",
+      "summary_sha256": "c23526364c5bc49e9370c74775c258a8a6f8558a4358606d118fa11837e0254b",
+      "verification_sha256": "ddaa2d457ae383ef4aa05a2fec701bca23e105b6ed308218f4b73997a8566baf",
+      "checkpoint_sha256": "3b47fb40e33c9fd4cef57a6014059a57fc8953fbce67b3f4bfb2f758693e2e17"
+    }
+  ],
+  "extension": {
+    "verified": true,
+    "protocol_sha256": "de73655e54f1bc6141bc4986f23ce4b0652b5140adc00eb8bebb6330a061d2ec",
+    "summary_sha256": "010791f263ff9cb8c023bb5e372d3a74663a9442a60c522bd25fe7687b56fbbf",
+    "validation_sha256": "b04dac5f6df2f059a10bb58396c27af83f94218ac59dc44fc54b82cea06062c0"
+  },
+  "split_plot_sha256": "16e2af5d9a0a29f5fbfa238f01263af02532012fe176e02f45a280d3fae45c55"
+}

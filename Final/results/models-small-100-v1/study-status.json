@@ -1,0 +1,9 @@
+{
+  "stage": "stopped_by_user_scope_reduction",
+  "completed_tasks": 24,
+  "completed_interior_tasks": 8,
+  "total_tasks": 300,
+  "exit_code": 130,
+  "monitor_stopped": true,
+  "replacement": "models-interior-100-v1"
+}

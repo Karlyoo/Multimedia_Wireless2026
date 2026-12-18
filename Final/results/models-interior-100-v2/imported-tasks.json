@@ -1,0 +1,485 @@
+{
+  "origin_configuration_sha256": "db6f3fed134306e126cc41944601ea1315b4e36872cbc9efd7aaea72d6b2e6be",
+  "tasks": [
+    {
+      "environment": 1,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-001-interior-model-101",
+      "original_result_sha256": "2b14fd21d3446c5e1db2a7a23e0aae598b1ba365632cf93ea585b8350084b826"
+    },
+    {
+      "environment": 2,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-002-interior-model-102",
+      "original_result_sha256": "4abbf39c10ee31fdf283673d6a59625d88714cabfcb62f7baa120b2e618df562"
+    },
+    {
+      "environment": 3,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-003-interior-model-103",
+      "original_result_sha256": "2652cec6bcd5c3ca7971bff3f6d4703e7534acaab8076389aad1a7c913774be0"
+    },
+    {
+      "environment": 4,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-004-interior-model-104",
+      "original_result_sha256": "38feafd8777bcad6e66c952b696191432113c7e8008eab10557cba0b9816db8f"
+    },
+    {
+      "environment": 5,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-005-interior-model-105",
+      "original_result_sha256": "d84eaffac0a3318150186142c5defd211f45937ca8f8a945e01b33a749051f58"
+    },
+    {
+      "environment": 6,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-006-interior-model-101",
+      "original_result_sha256": "2358b633fc50c00e87362b76df9ac3bf99ef2300243cd149b7013833686a5caf"
+    },
+    {
+      "environment": 7,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-007-interior-model-102",
+      "original_result_sha256": "071ea142ca8a6416dccccd7c924cf61a60cc52a15baeee76a9f4170d03900739"
+    },
+    {
+      "environment": 8,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-008-interior-model-103",
+      "original_result_sha256": "24f6a213f1a075080124bb8351a35f5ffd9ae9429f36f81d2afb8bc2c110f874"
+    },
+    {
+      "environment": 9,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-009-interior-model-104",
+      "original_result_sha256": "255610f40d7b6cadaa21a156ec0ce66b2ee9ab44b65007d97d3c5948bee5d5db"
+    },
+    {
+      "environment": 10,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-010-interior-model-105",
+      "original_result_sha256": "e8b27385e8ae5eeefd0f7f93e372df7e13465aa40d63fc4c3bc5c3355b05cf2d"
+    },
+    {
+      "environment": 11,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-011-interior-model-101",
+      "original_result_sha256": "9cc51a7e0ae2e9bc13e7798c5f1e321ff7513cd5c4ca1234c6708509147d292d"
+    },
+    {
+      "environment": 12,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-012-interior-model-102",
+      "original_result_sha256": "2d4a2d5d77f428de8e1c5fa36e419006a66aff9150dd30a26241c5a41a41c4c6"
+    },
+    {
+      "environment": 13,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-013-interior-model-103",
+      "original_result_sha256": "afddd8d09dd8419b7beb35ed4832aa96849e32c009536fef531ad462503f7b3b"
+    },
+    {
+      "environment": 14,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-014-interior-model-104",
+      "original_result_sha256": "1ebb93ed176c225d88ba8d541239380cbc82999eba936b02e9bd1983718889c0"
+    },
+    {
+      "environment": 15,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-015-interior-model-105",
+      "original_result_sha256": "4135e8cf3be7fa176e906abdc29fe16ef260dc339fb112d52d986c39ca06f3df"
+    },
+    {
+      "environment": 16,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-016-interior-model-101",
+      "original_result_sha256": "0fedbe861c1cd6535bd7b33182b7846bf9a4770c0a6be1d83d05f36c69d9d552"
+    },
+    {
+      "environment": 17,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-017-interior-model-102",
+      "original_result_sha256": "cf2f681ee80411de956692455af1d5da9ac9a8641f273f91abfba89fc9f2cc7a"
+    },
+    {
+      "environment": 18,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-018-interior-model-103",
+      "original_result_sha256": "9a915ee6f373fba799d3f10742e828c8dde79b2cb026d25f79289377cfd0ab7f"
+    },
+    {
+      "environment": 19,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-019-interior-model-104",
+      "original_result_sha256": "1606cc065a8e7c6757556e4287771233b054056f91cd74b366834ecc693d804d"
+    },
+    {
+      "environment": 20,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-020-interior-model-105",
+      "original_result_sha256": "7e561cf94b2b5f532e16a0486b0e1a3d7b7006de6c8d3606cac73797edd37db5"
+    },
+    {
+      "environment": 21,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-021-interior-model-101",
+      "original_result_sha256": "a9d6efcf38be1df6c7f7404e318921d129fe0337d8c07bdb685822df71e0cc7d"
+    },
+    {
+      "environment": 22,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-022-interior-model-102",
+      "original_result_sha256": "dac104f5bc5454a28a9959c21727e8d54863fa307c682c54a0c57e553f17c819"
+    },
+    {
+      "environment": 23,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-023-interior-model-103",
+      "original_result_sha256": "9fe17ed1507bdb102cf4bf4d2b01931325dbc95ae48403df20ae292e1d89d694"
+    },
+    {
+      "environment": 24,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-024-interior-model-104",
+      "original_result_sha256": "369a8bc10d3e220dfa7dc10e16259c16b644ba2a9c14638364f6c4ae66c8729c"
+    },
+    {
+      "environment": 25,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-025-interior-model-105",
+      "original_result_sha256": "1c2cdf2ce7917a028c9aca3531abe69f24bc92351449f8e3cd11e956b098e9f5"
+    },
+    {
+      "environment": 26,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-026-interior-model-101",
+      "original_result_sha256": "e1a97385868fc5bc1b938208ebf9ffd5dcf521d852ef4dc2aac8ce002284e41d"
+    },
+    {
+      "environment": 27,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-027-interior-model-102",
+      "original_result_sha256": "44459097169fb1c94e2b9d4824b2fe3dbae2a7caa50874859a1f06cf3cdd7f18"
+    },
+    {
+      "environment": 28,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-028-interior-model-103",
+      "original_result_sha256": "a8c40ca5ead0e128b1169ee612abb52ad09455f58aeecfc5202337193a7e1ffa"
+    },
+    {
+      "environment": 29,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-029-interior-model-104",
+      "original_result_sha256": "aa310570eae71b75b201c17824152458a86fe981ab38558b315217ecdd8eae95"
+    },
+    {
+      "environment": 30,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-030-interior-model-105",
+      "original_result_sha256": "f22f7970b9b3a8793e7375577abbf04e74fb97cc541b285794e42824926dec17"
+    },
+    {
+      "environment": 31,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-031-interior-model-101",
+      "original_result_sha256": "8f71854f07f5c2ec67198774a2ab720bbb9ba93660f6db51118e4e73db98ebf2"
+    },
+    {
+      "environment": 32,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-032-interior-model-102",
+      "original_result_sha256": "065afc3c708948436d7cf005ec192f1d1ce4ef8b13276b31c9963048b6c97fb0"
+    },
+    {
+      "environment": 33,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-033-interior-model-103",
+      "original_result_sha256": "fff7820b86122ffbe05e182f42e01f74ced4ac9900e750bbe70a752e630ccd69"
+    },
+    {
+      "environment": 34,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-034-interior-model-104",
+      "original_result_sha256": "39cb67e2a0824434d0464225fd78faaacfa15aa0af8ba73d48ef74a03c91aff6"
+    },
+    {
+      "environment": 35,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-035-interior-model-105",
+      "original_result_sha256": "c37506e976929ee2aa2656c1c876bd86a384e20fd333fce954c862aded92e7bb"
+    },
+    {
+      "environment": 36,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-036-interior-model-101",
+      "original_result_sha256": "d6a33a3a399856d8b0b270c69d33a27d8f00a9de4b7171cf37489da229bbb409"
+    },
+    {
+      "environment": 37,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-037-interior-model-102",
+      "original_result_sha256": "6547abb9376e5c459bf519e543dabbd7609cb7560fe3646b7d40211ac1890c2b"
+    },
+    {
+      "environment": 38,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-038-interior-model-103",
+      "original_result_sha256": "b5f7912119c6712c0293022d8daa740d209e082925e1e2cb25d1c2e04420030d"
+    },
+    {
+      "environment": 39,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-039-interior-model-104",
+      "original_result_sha256": "2b37d19b1d9d47b7aad87726fb082714c876a53d058affba4c34265e19d13914"
+    },
+    {
+      "environment": 40,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-040-interior-model-105",
+      "original_result_sha256": "fda072bb78024e2ba3a67f998c4854652c388d11979b8962ff6481c897d14bd1"
+    },
+    {
+      "environment": 41,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-041-interior-model-101",
+      "original_result_sha256": "c4ee289d6b459954c0df5c64e1897279eaf113ad14840e34e35f5675076d1159"
+    },
+    {
+      "environment": 42,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-042-interior-model-102",
+      "original_result_sha256": "a5e12211a0c80e13a24cc3e89beaef528fe681f3e2e9db763f2f4c37633e8f1f"
+    },
+    {
+      "environment": 43,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-043-interior-model-103",
+      "original_result_sha256": "5470a0b355e84d578b4e2e1525aaf80d109ba11159341dfb0d6e52005dd6f8be"
+    },
+    {
+      "environment": 44,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-044-interior-model-104",
+      "original_result_sha256": "372f852ca5efaa6a93dd8b4cd99874159d561001a5ffa3c7e3cd76a31d598075"
+    },
+    {
+      "environment": 45,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-045-interior-model-105",
+      "original_result_sha256": "bbed13ca1d49c40c64558a59a2467eb2ba9cfc43ace82fa18aa4b2a79a175003"
+    },
+    {
+      "environment": 46,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-046-interior-model-101",
+      "original_result_sha256": "48b796d467e02eacfd763d48955a334065690132761ea49390d6160d41f07887"
+    },
+    {
+      "environment": 47,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-047-interior-model-102",
+      "original_result_sha256": "12c0ba724d62886ea7a5e4f355537f7afcc7525ba7f8e76b0cf92d53fa90347f"
+    },
+    {
+      "environment": 48,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-048-interior-model-103",
+      "original_result_sha256": "f92d56205b4db6d3dca57718fe4aa217dd5c3df66e834e980a63cc8939b10a2b"
+    },
+    {
+      "environment": 49,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-049-interior-model-104",
+      "original_result_sha256": "cd195d98cb179990f11f4894481212f6ba98bdda50ba1b78487224fe07ba06c1"
+    },
+    {
+      "environment": 50,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-050-interior-model-105",
+      "original_result_sha256": "8b864e074f24f0c7cacf7938076901b270934f1bb6ff0a049455096e0ede2e99"
+    },
+    {
+      "environment": 51,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-051-interior-model-101",
+      "original_result_sha256": "44c67d12779d8e342bcfa7e6e6f9c559eb8b24a2c7e1f6debe3a87ba492769e6"
+    },
+    {
+      "environment": 52,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-052-interior-model-102",
+      "original_result_sha256": "d019c5918b1a7418dcc191737ed7599e772253269eb4635eb6d1807ed92a0aef"
+    },
+    {
+      "environment": 53,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-053-interior-model-103",
+      "original_result_sha256": "729786f3a3d184740ee9d3aab0dc5623eb6eacba61e80895550d3d00448827fa"
+    },
+    {
+      "environment": 54,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-054-interior-model-104",
+      "original_result_sha256": "8e6f10de4d042d3a3d753dba0d6f84794dc1fa4936761cf318d8f2fb043f3048"
+    },
+    {
+      "environment": 55,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-055-interior-model-105",
+      "original_result_sha256": "fe7fb23dbb43ed42de638509288db4588f3b6dd96cfa7cd0cb02b6b0cca7d98d"
+    },
+    {
+      "environment": 56,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-056-interior-model-101",
+      "original_result_sha256": "dbea9959920f7ecd70d593d4c1ab7ec1a739c18c32734f373e34714e8a08b1fb"
+    },
+    {
+      "environment": 57,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-057-interior-model-102",
+      "original_result_sha256": "559d08ee7958a25ed5cbe7670287d11ae16b155cedd9c417160eea6a461f6f14"
+    },
+    {
+      "environment": 58,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-058-interior-model-103",
+      "original_result_sha256": "43b8bf73972976409a4705d52e1b7ab5209fa553ccba7f35245a593c7b04029a"
+    },
+    {
+      "environment": 59,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-059-interior-model-104",
+      "original_result_sha256": "aa2166debe0d4b737ab30ccab01d04c5fb8316ef42d7973cd0128a0e432dd5b0"
+    },
+    {
+      "environment": 60,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-060-interior-model-105",
+      "original_result_sha256": "143be3cc86e5ffd2b5d8e9f8d458b375cc40f2920f4d9c2ba88e09a5caa944e5"
+    },
+    {
+      "environment": 61,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-061-interior-model-101",
+      "original_result_sha256": "7c61e47182ce4bf3d230a21fbca093adf63598c54068ea1384a631a0a05a67b2"
+    },
+    {
+      "environment": 62,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-062-interior-model-102",
+      "original_result_sha256": "456df7c645ee128efb0331b3381a51a68a9d90d4c6ec12161633af59fa47ddbc"
+    },
+    {
+      "environment": 63,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-063-interior-model-103",
+      "original_result_sha256": "3b8591ace18c3f73ebe2fad05c4ef524197da74feb64498a6c29536700aa62a8"
+    },
+    {
+      "environment": 64,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-064-interior-model-104",
+      "original_result_sha256": "3f5cd20beec04bef224be05d888c2edde558be3549092ab7718f8b0e1c8cddeb"
+    },
+    {
+      "environment": 65,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-065-interior-model-105",
+      "original_result_sha256": "19eba415673bb36a22d84efd9a0a6ead64ae12fa7e052600a8122c9f1fd7675c"
+    },
+    {
+      "environment": 66,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-066-interior-model-101",
+      "original_result_sha256": "cc36b4db41615cc773ea485bc6fdfd36963d9a66fc414d05f0e2155854e3a0af"
+    },
+    {
+      "environment": 67,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-067-interior-model-102",
+      "original_result_sha256": "995b30f54843e513e1bd3e2b70c1e5f8af14cdd611bdb8598beb6af8fb255681"
+    },
+    {
+      "environment": 68,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-068-interior-model-103",
+      "original_result_sha256": "3596fe441d4b20df48ce821a8aadecf7c0e7159d9a1233b59e1f512783eb78f5"
+    },
+    {
+      "environment": 69,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-069-interior-model-104",
+      "original_result_sha256": "0563a520f1137d0fe9a23d4319080436c2dbecf34db99d4da9ea3a2b9446fb0b"
+    },
+    {
+      "environment": 70,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-070-interior-model-105",
+      "original_result_sha256": "b76b687ab3f04505aaaa9d66f1d01737e53221d66059c4e4e1073817d019848a"
+    },
+    {
+      "environment": 71,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-071-interior-model-101",
+      "original_result_sha256": "271fb24f6a804ddd9e7f27a97d1b1f7e84331899ad5f994e4083b743103131e5"
+    },
+    {
+      "environment": 72,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-072-interior-model-102",
+      "original_result_sha256": "69c96f1fd91ab198534ac54f419c23ef5d18755cc677a321f5cf937c9911a806"
+    },
+    {
+      "environment": 73,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-073-interior-model-103",
+      "original_result_sha256": "e793defa395db4c61d4990a7f9e13b997b795dd44f9931d5e57a8afd5aeba004"
+    },
+    {
+      "environment": 74,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-074-interior-model-104",
+      "original_result_sha256": "c776d734db30f0377462acf5caf826493455c0d014278a9b9a92b6fad6405bd6"
+    },
+    {
+      "environment": 75,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-075-interior-model-105",
+      "original_result_sha256": "4f9c2448b2bee4a5612c6e436c59df317860ea76c74823731f4789a58417efcc"
+    },
+    {
+      "environment": 76,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-076-interior-model-101",
+      "original_result_sha256": "7b7a646e722fa10fad248bede0bb576425184d67c3667f407eed29a36c37374d"
+    },
+    {
+      "environment": 77,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-077-interior-model-102",
+      "original_result_sha256": "aff8d1fa4151c886fbcade59b1405b52672d2f960922ca282382dae3cec52791"
+    },
+    {
+      "environment": 78,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-078-interior-model-103",
+      "original_result_sha256": "0f8ec3b25f94d27aed09c12301bcf51524429d948df8238b457e202c6c37fb57"
+    },
+    {
+      "environment": 79,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-079-interior-model-104",
+      "original_result_sha256": "be5644a20b0a09722ec9d27e245e6b9f38f8a67113a4f661f919b4f95af677d3"
+    },
+    {
+      "environment": 80,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-interior-100-v1/environment-080-interior-model-105",
+      "original_result_sha256": "e1555775c6195f8c3de826f78ec8c7978b31e9f1eb6aac3d61fc103c5a4c8b8d"
+    }
+  ]
+}

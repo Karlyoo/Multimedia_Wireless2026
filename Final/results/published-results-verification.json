@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "studies": [
+    {
+      "study": "models-interior-100-v2",
+      "paired_tasks": 100,
+      "summary_sha256": "3b9ee71a847bc26c970ccf560db7914d59ee9031e44ff995b07913b934a61709"
+    },
+    {
+      "study": "models-edge-100-v1",
+      "paired_tasks": 100,
+      "summary_sha256": "c23526364c5bc49e9370c74775c258a8a6f8558a4358606d118fa11837e0254b"
+    },
+    {
+      "study": "sweep-100-v1",
+      "paired_tasks": 500,
+      "summary_sha256": "010791f263ff9cb8c023bb5e372d3a74663a9442a60c522bd25fe7687b56fbbf"
+    }
+  ],
+  "paired_tasks_verified": 700,
+  "scope": "Saved prediction hashes, six error metrics per model/task, environment coverage and aggregate mean/SD; no trained-checkpoint or raw-channel audit",
+  "source_sha256": "d70e49b4f59b666df28955210a8fa856ff7c2d9c1cc5ecd20c91a5ac83a87d5b"
+}

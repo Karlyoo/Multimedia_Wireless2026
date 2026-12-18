@@ -1,0 +1,85 @@
+{
+  "gate_pass": false,
+  "repeat_pass": true,
+  "finite_nonzero_pass": true,
+  "hash_checks_pass": true,
+  "observations": 231,
+  "exports": 7,
+  "spectrum_checks": 14,
+  "movement_covariance_errors": [
+    1.407964496751875,
+    1.407964496751875,
+    1.4088642896489167,
+    1.4088642896489167,
+    1.3770309108760979,
+    1.3770309108760979
+  ],
+  "thresholds": {
+    "covariance_relative_error_max": 0.01,
+    "similarity_min": 0.99
+  },
+  "summaries": [
+    {
+      "kind": "same_initialization",
+      "feature": "full100",
+      "comparisons": 3,
+      "passed": 3,
+      "covariance_error_min": 0.0,
+      "covariance_error_max": 0.0,
+      "similarity_min": 0.9999999999999996,
+      "similarity_max": 1.000000000000001
+    },
+    {
+      "kind": "same_initialization",
+      "feature": "subarray32",
+      "comparisons": 3,
+      "passed": 3,
+      "covariance_error_min": 0.0,
+      "covariance_error_max": 0.0,
+      "similarity_min": 0.999999999999999,
+      "similarity_max": 1.0000000000000002
+    },
+    {
+      "kind": "cross_path_equal_time",
+      "feature": "full100",
+      "comparisons": 3,
+      "passed": 3,
+      "covariance_error_min": 0.0,
+      "covariance_error_max": 0.0,
+      "similarity_min": 0.9999999999999991,
+      "similarity_max": 1.0
+    },
+    {
+      "kind": "cross_path_equal_time",
+      "feature": "subarray32",
+      "comparisons": 3,
+      "passed": 3,
+      "covariance_error_min": 0.0,
+      "covariance_error_max": 0.0,
+      "similarity_min": 0.9999999999999996,
+      "similarity_max": 1.0000000000000004
+    },
+    {
+      "kind": "revisit",
+      "feature": "full100",
+      "comparisons": 96,
+      "passed": 38,
+      "covariance_error_min": 0.00014859470356608928,
+      "covariance_error_max": 0.3931330597699972,
+      "similarity_min": 0.9602335717714344,
+      "similarity_max": 0.9999999937891837
+    },
+    {
+      "kind": "revisit",
+      "feature": "subarray32",
+      "comparisons": 96,
+      "passed": 38,
+      "covariance_error_min": 9.3517291869208e-05,
+      "covariance_error_max": 0.3005113229743906,
+      "similarity_min": 0.9758599167660124,
+      "similarity_max": 0.9999999971879353
+    }
+  ],
+  "analysis_source_sha256": "4145d91bad6833d8f1986aa956774fd8f3d409ba8fd89dbbb7c18962f6a8a8c1",
+  "decision": "STOP map generation and localization training; generator fails position-only consistency gate"
+}

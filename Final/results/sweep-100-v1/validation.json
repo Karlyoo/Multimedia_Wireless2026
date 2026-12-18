@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "formal_complete": true,
+  "tasks_verified": 500,
+  "protocol_and_nested_subsets_pass": true,
+  "frozen_interior_test_validation_pass": true,
+  "input_and_artifact_hashes_pass": true,
+  "full_data_reuse_identical": true,
+  "finite_metrics_recomputed": true,
+  "checkpoint_cases": 25,
+  "source_sha256": "9f18fc3bbe8555c76bb1b978261fd317a0f973c94a6f06ce060cf7316bb31819",
+  "figure_sha256": {
+    "training-fraction-sweep.png": "ff64f97cc0ac10788736a9eec3bdeb5b014ccdbab2e4971ec694b458b124350d",
+    "topedge-result.png": "96b7a21df424e378b4d2d2b8e940c07e84f5d181f32e65324b6a661dc5c5493a"
+  }
+}

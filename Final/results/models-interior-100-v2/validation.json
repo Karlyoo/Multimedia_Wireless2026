@@ -1,0 +1,13 @@
+{
+  "formal_complete": true,
+  "tasks_verified": 100,
+  "environments_per_split": {
+    "interior": 100
+  },
+  "position_split_disjoint": true,
+  "oof_groups_disjoint": true,
+  "finite_predictions": true,
+  "saved_metrics_recomputed": true,
+  "feature_hashes_pass": true,
+  "analysis_source_sha256": "5cf96956483f89306c57ad028bd42866f0e15f828b4e308c93db6bcbf35b07b3"
+}

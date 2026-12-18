@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "valid_unique_simulation_seeds": 100,
+  "raw_hashes_checked": 100,
+  "feature_hashes_checked": 100,
+  "covariance_recomputations": 111800,
+  "max_feature_error": 0,
+  "covariance_psd_checks": 300,
+  "pilot_formal_raw_regression": true,
+  "source_sha256": "90ef98b785989f424caf9694293e301ffe482286628a7e0cd0ed2f0efef67615"
+}

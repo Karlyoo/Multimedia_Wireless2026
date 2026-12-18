@@ -1,0 +1,79 @@
+{
+  "environment": 1,
+  "case": "interior-025",
+  "model_seed": 101,
+  "feature_sha256": "bb0bc2dd5c340a7a2f621042cee87e05ab8001f616fe08921b2bcb3ab2adb0d3",
+  "reused": false,
+  "seconds": 2.5493317560176365,
+  "epochs": 10,
+  "history": [
+    {
+      "epoch": 1,
+      "validation_scaled_mse": 0.977955162525177
+    },
+    {
+      "epoch": 2,
+      "validation_scaled_mse": 0.8369234204292297
+    },
+    {
+      "epoch": 3,
+      "validation_scaled_mse": 0.6924328207969666
+    },
+    {
+      "epoch": 4,
+      "validation_scaled_mse": 0.542863667011261
+    },
+    {
+      "epoch": 5,
+      "validation_scaled_mse": 0.39686447381973267
+    },
+    {
+      "epoch": 6,
+      "validation_scaled_mse": 0.27008703351020813
+    },
+    {
+      "epoch": 7,
+      "validation_scaled_mse": 0.17074136435985565
+    },
+    {
+      "epoch": 8,
+      "validation_scaled_mse": 0.10708045214414597
+    },
+    {
+      "epoch": 9,
+      "validation_scaled_mse": 0.07367850095033646
+    },
+    {
+      "epoch": 10,
+      "validation_scaled_mse": 0.05914510414004326
+    }
+  ],
+  "training_seconds": {
+    "rf": 1.8964842389978003,
+    "mlp": 0.06290654098847881
+  },
+  "metrics": {
+    "rf": {
+      "mean": 0.42025437556788087,
+      "median": 0.42461386639928883,
+      "rmse": 0.4360942966289246,
+      "p90": 0.5802403258066082,
+      "within_05": 0.7615384615384615,
+      "within_1": 1.0
+    },
+    "mlp": {
+      "mean": 0.5869242871342563,
+      "median": 0.6358353362734317,
+      "rmse": 0.6123288572245941,
+      "p90": 0.751201863360062,
+      "within_05": 0.2230769230769231,
+      "within_1": 1.0
+    }
+  },
+  "hashes": {
+    "predictions.npz": "a4c5dce8d8eb091708d2eb71487062184218de3166f31f42bc35705d5f8dbf01",
+    "splits.npz": "6cabb179176c5b66ab37bdb122fbefe180212b1606d7d23ce6ff352ea4d98cd9",
+    "rf-and-preprocessing.joblib": "a00fca643b7b37248183429bc84872297c2f92771c3fac1ed85281f945b6d414",
+    "direct.pt": "95fb9e99da5b117113ac4e326f48ebee48558a15b01eae9655f8a5655dc5d2f6"
+  }
+}

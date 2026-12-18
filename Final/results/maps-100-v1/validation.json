@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "environments": 100,
+  "unique_seeds": 100,
+  "positions_per_environment": 1118,
+  "spectrum_checks": 300,
+  "formal_requirement_met": true,
+  "raw_hashes_unique": true,
+  "total_raw_bytes": 5724160000
+}

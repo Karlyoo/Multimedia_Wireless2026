@@ -1,0 +1,52 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "environment": 1,
+      "split": "interior",
+      "max_absolute_errors": {
+        "rf": 0.0,
+        "mlp": 0.0,
+        "hybrid": 0.0
+      }
+    },
+    {
+      "environment": 25,
+      "split": "interior",
+      "max_absolute_errors": {
+        "rf": 0.0,
+        "mlp": 0.0,
+        "hybrid": 0.0
+      }
+    },
+    {
+      "environment": 50,
+      "split": "interior",
+      "max_absolute_errors": {
+        "rf": 0.0,
+        "mlp": 0.0,
+        "hybrid": 0.0
+      }
+    },
+    {
+      "environment": 75,
+      "split": "interior",
+      "max_absolute_errors": {
+        "rf": 0.0,
+        "mlp": 0.0,
+        "hybrid": 0.0
+      }
+    },
+    {
+      "environment": 100,
+      "split": "interior",
+      "max_absolute_errors": {
+        "rf": 0.0,
+        "mlp": 0.0,
+        "hybrid": 0.0
+      }
+    }
+  ],
+  "source_sha256": "46c5b948a08e2f34a19c39d25578d27d90826f282481e63d8d5bf36fafc2b7a5",
+  "tolerance_m": 1e-05
+}

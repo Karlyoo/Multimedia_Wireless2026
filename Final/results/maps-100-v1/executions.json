@@ -1,0 +1,2502 @@
+[
+  {
+    "environment": 1,
+    "seed": 1997546382,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1997546382",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-001"
+    ],
+    "returncode": 0,
+    "seconds": 1.6434719930111896,
+    "raw_sha256": "682aa9b9ff1d07ebe3c1b70355d3325bdd7206602e8ebca58d92c445372c4fcd",
+    "feature_sha256": "bb0bc2dd5c340a7a2f621042cee87e05ab8001f616fe08921b2bcb3ab2adb0d3",
+    "checks": {
+      "seed": 1997546382,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 2.1648360770195723,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 2,
+    "seed": 218629499,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=218629499",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-002"
+    ],
+    "returncode": 0,
+    "seconds": 4.2657511360011995,
+    "raw_sha256": "3bec05384ee368471a9e7410283c82c4858966a796fd7dda0d3cddf610167b50",
+    "feature_sha256": "5745d09d8ad35635dd61c45f25e246443711af8038b0274d9f05ab60791ef1a1",
+    "checks": {
+      "seed": 218629499,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.7479771389917005,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 3,
+    "seed": 797906850,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=797906850",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-003"
+    ],
+    "returncode": 0,
+    "seconds": 2.287861856020754,
+    "raw_sha256": "8b248aeec0ca5ac34eb57d89178f471d91cb434f5707e6905c75d54ac9370778",
+    "feature_sha256": "29a6c13f19e6a4d56abf5b6c2fc525d45b2418140933f22b1623c12c7580122d",
+    "checks": {
+      "seed": 797906850,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 2.7488490500254557,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 4,
+    "seed": 902393422,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=902393422",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-004"
+    ],
+    "returncode": 0,
+    "seconds": 3.9399516909907106,
+    "raw_sha256": "6b0fc587ea222e6b01ca2e3191f8b83472328bf13a16ead060dc9e146a6c9947",
+    "feature_sha256": "c342fada3ffecc840ddf4e5ac5d01d4b8f025ac42c76c980de37ce4f9b034190",
+    "checks": {
+      "seed": 902393422,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.382102092989953,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 5,
+    "seed": 1415907272,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1415907272",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-005"
+    ],
+    "returncode": 0,
+    "seconds": 4.808643340016715,
+    "raw_sha256": "7ea32bcc02a27db2d407bba8ffaf5fbdc8800ff18cf438e1ef0a07a484e3cd03",
+    "feature_sha256": "d850249a76b6b3208359e89e1ca9c68ed27d7ee06afea3ed1c991c4fe3a2a436",
+    "checks": {
+      "seed": 1415907272,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.221042340999702,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 6,
+    "seed": 1956850849,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1956850849",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-006"
+    ],
+    "returncode": 0,
+    "seconds": 3.0850412670115475,
+    "raw_sha256": "6f53f4ed3edb791d87f4538558411b2dd951a5c2e9e4f4a2e83cc7c0ec4ac141",
+    "feature_sha256": "01cec5a888aa855b4f25f873484a6be71b629b826e06a860cc24006fb45876ef",
+    "checks": {
+      "seed": 1956850849,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.5214674190210644,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 7,
+    "seed": 1841603113,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1841603113",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-007"
+    ],
+    "returncode": 0,
+    "seconds": 3.436765409016516,
+    "raw_sha256": "12e547aa23a1f66d2a496732a90e8b5e4a1ec759584cf224721c8ed6c1d56955",
+    "feature_sha256": "af542b3298efd907aff9a19bc8545d2393114c38976fcba34404d26edbee7c0f",
+    "checks": {
+      "seed": 1841603113,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.864908412011573,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 8,
+    "seed": 305154232,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=305154232",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-008"
+    ],
+    "returncode": 0,
+    "seconds": 4.117813994991593,
+    "raw_sha256": "0e6987d8b1c3b57bce66401e99b3f463ee2f36ad90e6108431e06ea28332a715",
+    "feature_sha256": "c05333cc6eb500cf1060b17bcdcd3a71acbba1ec8a6c04b64f5715516703a8f7",
+    "checks": {
+      "seed": 305154232,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.530220349988667,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 9,
+    "seed": 1842433468,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1842433468",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-009"
+    ],
+    "returncode": 0,
+    "seconds": 4.46672360697994,
+    "raw_sha256": "20dd4a07da5ae7271da51994ad746e70bd81cdefc543733ddeb9356f448e8081",
+    "feature_sha256": "c4a42881e416be2e07d2f5bffe1d54b65d4059631dc5c3d7e44cb41229ca1334",
+    "checks": {
+      "seed": 1842433468,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.877955103991553,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 10,
+    "seed": 971081196,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=971081196",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-010"
+    ],
+    "returncode": 0,
+    "seconds": 2.7056123679794837,
+    "raw_sha256": "5001b5f1d9757c52ff4babcb03a64c9fdc43d3b1f97455888b5118e41f44e503",
+    "feature_sha256": "4239d26e41da98a75460b8403342fa1620eb191688ff4260e2a11cac5c0b0a1d",
+    "checks": {
+      "seed": 971081196,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.1246726559766103,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 11,
+    "seed": 2036410158,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=2036410158",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-011"
+    ],
+    "returncode": 0,
+    "seconds": 3.3196486819942947,
+    "raw_sha256": "544460623b6f0c6dfe1fefeb9b35015db373d5cfa7f2aa45bbd4984be8438131",
+    "feature_sha256": "d65425c4107be90af8fb61a4314039def402d89270c8dc00266fc325f7193f4e",
+    "checks": {
+      "seed": 2036410158,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.7737441200006288,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 12,
+    "seed": 94238695,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=94238695",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-012"
+    ],
+    "returncode": 0,
+    "seconds": 2.716124546015635,
+    "raw_sha256": "5645e60d3f1846dc2d3ba9692df270b4cd879d9fe65e50566d0f2ba87e6d2228",
+    "feature_sha256": "18ad56a0e43969c46920064555dee9faa9b912b21a196d7a748c25c0834c682c",
+    "checks": {
+      "seed": 94238695,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.1380826950189658,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 13,
+    "seed": 1263556845,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1263556845",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-013"
+    ],
+    "returncode": 0,
+    "seconds": 4.464611303003039,
+    "raw_sha256": "7b5e7efdc6d77903a189d7d23a2b5a6f8eefd68dc71e2a6bd8b1b09cc339a274",
+    "feature_sha256": "fd05d955ecd01d6b5d4f95b680c51b629d51c4fcc3a28f8396ca3337ef65aed4",
+    "checks": {
+      "seed": 1263556845,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.9285092130012345,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 14,
+    "seed": 561986342,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=561986342",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-014"
+    ],
+    "returncode": 0,
+    "seconds": 3.7808115289954003,
+    "raw_sha256": "1caffef293a22fd95c5a7d44911e146a542b2db874b869d6e966a91c6af7455f",
+    "feature_sha256": "b69555b36c0f81de1ac4786557081ad0a253c2a4caf35a7dbbf669ee52b98814",
+    "checks": {
+      "seed": 561986342,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.218886968999868,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 15,
+    "seed": 1120862413,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1120862413",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-015"
+    ],
+    "returncode": 0,
+    "seconds": 3.091956089978339,
+    "raw_sha256": "1cfe76cf0bb330e68f8c74553d3ed0eb00505fae8a7c61a09637b8f9c06d6de6",
+    "feature_sha256": "3c221aaf4a67b136daffe5fbf2f82451cd5ff69d9e237e87c44f9950f2bf55ac",
+    "checks": {
+      "seed": 1120862413,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.5434060889820103,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 16,
+    "seed": 830103566,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=830103566",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-016"
+    ],
+    "returncode": 0,
+    "seconds": 4.778001525992295,
+    "raw_sha256": "63245a11117c77bc8b5cafedda5c4d457056aae287e73f26029f29d5ffed8014",
+    "feature_sha256": "30ba334e8add229bd6a579408b61996533a606dcda3230aea939d7221be25b37",
+    "checks": {
+      "seed": 830103566,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.186463163990993,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 17,
+    "seed": 569609292,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=569609292",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-017"
+    ],
+    "returncode": 0,
+    "seconds": 3.440388279996114,
+    "raw_sha256": "eac189045199d2ae00c4721784587473cefe9ea739a122c0931c8b3186f1aaf3",
+    "feature_sha256": "589b9baa2cac95dd3815e92a58d7a4e3f6fc73d65776b4c385fb928b23d15efa",
+    "checks": {
+      "seed": 569609292,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.8679466350004077,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 18,
+    "seed": 1720560384,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1720560384",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-018"
+    ],
+    "returncode": 0,
+    "seconds": 4.238857794000069,
+    "raw_sha256": "26bf7292f9758c3a42d299dbc5018e0e6660173bacd80c3bd414ec6f82a03877",
+    "feature_sha256": "818919b85f9dcb403cbad5fdc47e7e1a191668b5e2f02ac3aa26f9fbaf0a4886",
+    "checks": {
+      "seed": 1720560384,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.661958020005841,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 19,
+    "seed": 1989794194,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1989794194",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-019"
+    ],
+    "returncode": 0,
+    "seconds": 4.516048532008426,
+    "raw_sha256": "a9dcbd52a5d62caeaece369b0c67a7786f851a387834843dac5c9cebe5c05a6e",
+    "feature_sha256": "1b6820642002cf0a87aae7c3c050feacff78ae8c0d3938f24af031477b04c436",
+    "checks": {
+      "seed": 1989794194,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.3414022809884045,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 20,
+    "seed": 1038122013,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1038122013",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-020"
+    ],
+    "returncode": 0,
+    "seconds": 8.605840437987354,
+    "raw_sha256": "bde225a1fb14f3c577b44e75ccaa26a3b9290c907a81c29369e6c9764f76d605",
+    "feature_sha256": "68e75ebe6ef7a7e75bff85f100f1aae8009cb515b726d6bcddb0ffab95cebd70",
+    "checks": {
+      "seed": 1038122013,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 9.039746553986333,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 21,
+    "seed": 1705625248,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1705625248",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-021"
+    ],
+    "returncode": 0,
+    "seconds": 5.1420177439867985,
+    "raw_sha256": "891455d13b43daebe5d1dbd16217f4fc976a4ccaf659ccd627283449856dfdf7",
+    "feature_sha256": "3c0a6465b971c94190cd49540c7cb5b7da8559813c893f0d58f5ff55708fa10f",
+    "checks": {
+      "seed": 1705625248,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 6.074965062987758,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 22,
+    "seed": 1270349098,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1270349098",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-022"
+    ],
+    "returncode": 0,
+    "seconds": 7.2002718659932725,
+    "raw_sha256": "4fe6d89f4386d31f45c96ea88e342ae11d5b523d341ef53350efa343f9f64fac",
+    "feature_sha256": "a6b1a183df95ec918beb45c970f4f1da68f556ac1c2f7e8fb30f45ca2f0709f6",
+    "checks": {
+      "seed": 1270349098,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 7.667661220009904,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 23,
+    "seed": 462107169,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=462107169",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-023"
+    ],
+    "returncode": 0,
+    "seconds": 8.031576036999468,
+    "raw_sha256": "0c341c11428b0e46e54dae3d458f16c826d6a8803841094cce0bbbd91d72a71c",
+    "feature_sha256": "c5fdf80ced8c22219e954c90d86003fda8ccdd9f5256d2de5a247ed7fa3dee03",
+    "checks": {
+      "seed": 462107169,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 8.42824379101512,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 24,
+    "seed": 1487494837,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1487494837",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-024"
+    ],
+    "returncode": 0,
+    "seconds": 2.9018344090145547,
+    "raw_sha256": "ef1800e1da111aef4449169ce6af752ba1ee4337f79603e4086d5df34c864175",
+    "feature_sha256": "70412aeb2de73e6dd13ffeb40265a496d9b40e96f5d28f738839a7ae290bfec4",
+    "checks": {
+      "seed": 1487494837,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.303794066014234,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 25,
+    "seed": 1412910548,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1412910548",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-025"
+    ],
+    "returncode": 0,
+    "seconds": 3.740873790025944,
+    "raw_sha256": "24e055cfd878666823e6267b3e95a4f5cc699de48310f9f386584ab8f95021b1",
+    "feature_sha256": "0553ccba41d62efb6fd6e15313b4b6a9977dada426fe23324b7ec7091ed726b1",
+    "checks": {
+      "seed": 1412910548,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.165569377015345,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 26,
+    "seed": 1615841405,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1615841405",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-026"
+    ],
+    "returncode": 0,
+    "seconds": 3.366537266992964,
+    "raw_sha256": "eacd382b69506c60831720595ccdbb69311b29b3dd0f071f3bc74b1daeee8d2b",
+    "feature_sha256": "e18dc7952da3c3884e177396185b5f7e9bcee9dba9058d06fe32f9eb461c487e",
+    "checks": {
+      "seed": 1615841405,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.781680640007835,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 27,
+    "seed": 341183611,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=341183611",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-027"
+    ],
+    "returncode": 0,
+    "seconds": 4.6565017849789,
+    "raw_sha256": "5465a7531e60dedcf17422afa241bdcd401d694f20d581ff0a69846922b3a1e8",
+    "feature_sha256": "ad7c8f70984362244346ba6078e487135273bb79e42ac07e3e8fd679cd5ab88d",
+    "checks": {
+      "seed": 341183611,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.078455872979248,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 28,
+    "seed": 1569079427,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1569079427",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-028"
+    ],
+    "returncode": 0,
+    "seconds": 4.045513386983657,
+    "raw_sha256": "c4eda96822ec298e9ef5f69c51c5f7bbb3abfaf88019bc5fb1eb5c8dc3e7df19",
+    "feature_sha256": "616d59f6d6def2e4ed97dc76cde8c096d59b10ebad68e2ceadb10c6e86f67793",
+    "checks": {
+      "seed": 1569079427,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.519767191988649,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 29,
+    "seed": 1965618501,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1965618501",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-029"
+    ],
+    "returncode": 0,
+    "seconds": 2.6738185249851085,
+    "raw_sha256": "0c4a8c02e7ff11afe2be2637b766e2fbbd364b3feb523598cc403d69948509a7",
+    "feature_sha256": "46d095ecc1d9701c96da034a5e29f64c265b515b03e310cd22714fa901fab6fe",
+    "checks": {
+      "seed": 1965618501,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.1699156159884296,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 30,
+    "seed": 2077592471,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=2077592471",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-030"
+    ],
+    "returncode": 0,
+    "seconds": 3.3928240220120642,
+    "raw_sha256": "a52480762db0e2226ba47b7996a6876d76dc7f1398a905000f4c8f306260de86",
+    "feature_sha256": "7d49aadea68591f111187039fdf71d75567ec90a7bf565756d01deebb142e356",
+    "checks": {
+      "seed": 2077592471,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.818536092992872,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 31,
+    "seed": 1014869406,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1014869406",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-031"
+    ],
+    "returncode": 0,
+    "seconds": 4.810180439002579,
+    "raw_sha256": "1b193021748705aa3097de8a6156c47bea5eb40ad79c1fb2458529d078d7b1d4",
+    "feature_sha256": "962bf5f72e9cd82247d58c4f6bebfcde6c55b93d2f0e977bd95499178d02b4a2",
+    "checks": {
+      "seed": 1014869406,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.214923569990788,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 32,
+    "seed": 1673744020,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1673744020",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-032"
+    ],
+    "returncode": 0,
+    "seconds": 5.4379720949800685,
+    "raw_sha256": "cb7abad106494c268cca741e6fd1db054d53db9cdcd722871a27eacc870adcae",
+    "feature_sha256": "13a3ee9669e256b6e0ee43736a45f7dd800db673578c1e026334835363f0f9c7",
+    "checks": {
+      "seed": 1673744020,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.843335682991892,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 33,
+    "seed": 2011071010,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=2011071010",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-033"
+    ],
+    "returncode": 0,
+    "seconds": 3.7869887100241613,
+    "raw_sha256": "a68af2e2eb22b337dd039adf3d98dc33e40472d1fa6994de6f7e394b7c60fdeb",
+    "feature_sha256": "25347edd19747140d72a77a9ae7305ce1d5da283f81c8cd8f3de0773737df179",
+    "checks": {
+      "seed": 2011071010,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.249340609007049,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 34,
+    "seed": 73475920,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=73475920",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-034"
+    ],
+    "returncode": 0,
+    "seconds": 2.39861614399706,
+    "raw_sha256": "201c9a5d8ebf685f63d98c6a721b060c3b2706c32050aabfa233166a23aa5219",
+    "feature_sha256": "6fb79ff85bd0a1a048c5304e85989c8492d112900be7291141d1f75ac80a76c2",
+    "checks": {
+      "seed": 73475920,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 2.8588951709971298,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 35,
+    "seed": 1105182216,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1105182216",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-035"
+    ],
+    "returncode": 0,
+    "seconds": 3.011732894985471,
+    "raw_sha256": "baf432fc426e3ad11b2f8a55ae97fc9e3478db308cbce99ab2c960998347f6d7",
+    "feature_sha256": "bd528f8531283d905adccd7a12621fb83b68984cdff96fba37b9dc36092e6b2c",
+    "checks": {
+      "seed": 1105182216,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.427580068993848,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 36,
+    "seed": 531637582,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=531637582",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-036"
+    ],
+    "returncode": 0,
+    "seconds": 3.0526807010173798,
+    "raw_sha256": "37f6f30b743d464d37ba9b7aad960ea28954fb04973b952456965a74baf1dd13",
+    "feature_sha256": "f5f21f0c7458f35058cfb5ca36caae95bc65b07b40a63020da83546a86451fe6",
+    "checks": {
+      "seed": 531637582,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.492427665012656,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 37,
+    "seed": 1657167289,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1657167289",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-037"
+    ],
+    "returncode": 0,
+    "seconds": 4.46034246700583,
+    "raw_sha256": "a20d425aac7dfde22d859af68a8ac77c64a1a375ccd4757e42032de8aff5e479",
+    "feature_sha256": "ee1343073c25369491c9057f2cea74557da6374b4fdea43c674c060e5a613c74",
+    "checks": {
+      "seed": 1657167289,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.89215595801943,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 38,
+    "seed": 790238419,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=790238419",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-038"
+    ],
+    "returncode": 0,
+    "seconds": 4.1503617920097895,
+    "raw_sha256": "d42a148c24760b2b8793c0081509168f1085485fb1d0dd2e74e7fcff8a8306fb",
+    "feature_sha256": "ee206a6d170eb405bfce1935abd6a3811bbad29afb2a9491bdd61052a4e1daed",
+    "checks": {
+      "seed": 790238419,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.648465457023121,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 39,
+    "seed": 1617670326,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1617670326",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-039"
+    ],
+    "returncode": 0,
+    "seconds": 3.4616306130192243,
+    "raw_sha256": "1a22f0ab0da03d4fe89e0391ca7a46599f1e1b4de1664659b4d728e87a70a0c5",
+    "feature_sha256": "d7b3a927a0977626482d96d823c35d0f357ae4251e9b539e0b88af437a27bdf3",
+    "checks": {
+      "seed": 1617670326,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.855090672004735,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 40,
+    "seed": 1241495981,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1241495981",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-040"
+    ],
+    "returncode": 0,
+    "seconds": 2.077271927992115,
+    "raw_sha256": "4b920ed41a3e57821f4c88f18c9c1028ecf25e14e6278a304cdb6b2186a4bf91",
+    "feature_sha256": "e2358f7181da8ecdb19413823875364ebccba1d4619c7b8a3a63f939b7c248a2",
+    "checks": {
+      "seed": 1241495981,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 2.532288938004058,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 41,
+    "seed": 1996792382,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1996792382",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-041"
+    ],
+    "returncode": 0,
+    "seconds": 3.3738606279948726,
+    "raw_sha256": "628867aab27bcd42a8a55ba38b4ef68e9aafb222df24d4fc9bb4bf71390f3e51",
+    "feature_sha256": "f89224d2b456654197a52df3ab98c6d085ed3959abb8091c28c53916c91d5b91",
+    "checks": {
+      "seed": 1996792382,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.8277816379850265,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 42,
+    "seed": 1863533493,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1863533493",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-042"
+    ],
+    "returncode": 0,
+    "seconds": 3.061811260995455,
+    "raw_sha256": "98848c82b3e4543f39fe0dc899c36377d6d4a1c793af22f920bf52ffc17205a4",
+    "feature_sha256": "7ebf811c942fedd35896e779a9f4ceb604bac81e74a7c6656a5a401c4f51d034",
+    "checks": {
+      "seed": 1863533493,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.5589454759901855,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 43,
+    "seed": 707673208,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=707673208",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-043"
+    ],
+    "returncode": 0,
+    "seconds": 3.7640140999865253,
+    "raw_sha256": "e28192d31d9e0e7ed84f7e64fb1f9f265bbd221322c7c64ac275469e6d0d4be5",
+    "feature_sha256": "15a7084df69e7217d846bf9b36af4239a54a4b3e83d4de67d0a5dbe47824e466",
+    "checks": {
+      "seed": 707673208,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.194009314000141,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 44,
+    "seed": 1297714282,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1297714282",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-044"
+    ],
+    "returncode": 0,
+    "seconds": 4.433129248995101,
+    "raw_sha256": "08c9fd68dcb86115c1437203b53fb8aebe1a840a4c9e70edabe0ace61e3b82d6",
+    "feature_sha256": "98979dce831d18ffcf4095d512dea28633af9c97f28577a35c6f35dd35c06f3e",
+    "checks": {
+      "seed": 1297714282,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.8797587309964,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 45,
+    "seed": 2128672626,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=2128672626",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-045"
+    ],
+    "returncode": 0,
+    "seconds": 4.118743180006277,
+    "raw_sha256": "ee631383088be88be4cf6b0cde5243df921b7533e065a122513e158af8e444e2",
+    "feature_sha256": "e9eb8a1dbcb422ea19432a8cbc038b188d11450e2efe4b1160f23cb800ccde02",
+    "checks": {
+      "seed": 2128672626,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.613129865989322,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 46,
+    "seed": 638590081,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=638590081",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-046"
+    ],
+    "returncode": 0,
+    "seconds": 4.100972685992019,
+    "raw_sha256": "2e3dabdc3b8c89b8f963976c63db12b79be4d93ee2497b415877b20837750fb8",
+    "feature_sha256": "900cd4f3b8127b4d98d1bf40c9fe3473c479181ec6d2d9429fe7e5a6aa9e14ec",
+    "checks": {
+      "seed": 638590081,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.635089177987538,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 47,
+    "seed": 846447764,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=846447764",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-047"
+    ],
+    "returncode": 0,
+    "seconds": 3.071841602009954,
+    "raw_sha256": "6f9b873126f3be7ac374e5fa38632b733329ca4972541e905bd4b12635960fd4",
+    "feature_sha256": "bbed40fe08de0e7fb1b8fd2d90834755dd3b2e2de1e5eead50355a5566c4f777",
+    "checks": {
+      "seed": 846447764,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.5696497750177514,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 48,
+    "seed": 2017591810,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=2017591810",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-048"
+    ],
+    "returncode": 0,
+    "seconds": 4.126881258009234,
+    "raw_sha256": "8c6eb3e911fe2232bd9d77350755ee11501e6ba0f84425abb284fe8aba3ba893",
+    "feature_sha256": "60c44869eb8b9300c065c344ebbc3dea7ecb49774e16deae08aa326726a0cd8c",
+    "checks": {
+      "seed": 2017591810,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.544995125994319,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 49,
+    "seed": 1017018884,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1017018884",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-049"
+    ],
+    "returncode": 0,
+    "seconds": 4.12378653002088,
+    "raw_sha256": "b454a5a9f937c9c489a84a367f55e4ffc49b43f0cfdfd05c4f8773231f9dfd60",
+    "feature_sha256": "d3a174144392ad21fb5e66818746a1d6bc5c121031afdfa21e4819babae098fe",
+    "checks": {
+      "seed": 1017018884,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.542101297003683,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 50,
+    "seed": 780369156,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=780369156",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-050"
+    ],
+    "returncode": 0,
+    "seconds": 3.763706583005842,
+    "raw_sha256": "b76112ea94307d482d7fedca7b611a3ef5f10397ddbdef8bcc8aa6dce4dcd1bf",
+    "feature_sha256": "e9bb6a0ef2c1f778d76be36653da783a08b063ab305f2bd90d83d3afef5e8307",
+    "checks": {
+      "seed": 780369156,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.270068710000487,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 51,
+    "seed": 315626599,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=315626599",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-051"
+    ],
+    "returncode": 0,
+    "seconds": 3.3830293630016968,
+    "raw_sha256": "91deb8e105703977dd7bfd09ed4f67e4916dc75d9efc7862f3b26563757552c3",
+    "feature_sha256": "3b7da107af89bc7f887e2c010cfdd6c56dc4479e1b598b4d871fd67ac6c36cc8",
+    "checks": {
+      "seed": 315626599,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.802567998995073,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 52,
+    "seed": 713994943,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=713994943",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-052"
+    ],
+    "returncode": 0,
+    "seconds": 3.38357275899034,
+    "raw_sha256": "b3ebc9dc0f78ad180ad453385a69588a0bc58dd3141479cbb746a2ede87738ec",
+    "feature_sha256": "9d6a5fa8a437453373e526bbc2265428014e396e2773327da95e27f039a698f0",
+    "checks": {
+      "seed": 713994943,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.816631096007768,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 53,
+    "seed": 599450830,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=599450830",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-053"
+    ],
+    "returncode": 0,
+    "seconds": 6.125209307996556,
+    "raw_sha256": "be6f221adb12f59c912bc2e285a2ad015b7eae657cc72e8adfd769f3efd48423",
+    "feature_sha256": "4ac6d022a028fe840b3b9f388e5c27a35e393d6a3303214bd930a7474125fdf1",
+    "checks": {
+      "seed": 599450830,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 6.6292136989941355,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 54,
+    "seed": 2032571516,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=2032571516",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-054"
+    ],
+    "returncode": 0,
+    "seconds": 2.7637259350158274,
+    "raw_sha256": "df8342881eb642aca6468756f57cd45304bfb541edc59fb5ea43542a251079c1",
+    "feature_sha256": "457b4f7cc80a41128f4bdf91391ba4c54e65f8cf3108a238bf49eab43d1106b0",
+    "checks": {
+      "seed": 2032571516,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.1927990739932284,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 55,
+    "seed": 1535850273,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1535850273",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-055"
+    ],
+    "returncode": 0,
+    "seconds": 4.446183244988788,
+    "raw_sha256": "bbc2b3967d0f66e2f6346c2ff5610ccf5aaef759187a105d96b300e53314e952",
+    "feature_sha256": "3779953f4a003f06b30abd697c253abd3878bfcc103f3a71c30eaea59364c182",
+    "checks": {
+      "seed": 1535850273,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.886962952004978,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 56,
+    "seed": 714066179,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=714066179",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-056"
+    ],
+    "returncode": 0,
+    "seconds": 4.8485704970080405,
+    "raw_sha256": "1ae04675a81c753d750331afc69c2f9b1fc7fe2aff5d5ac450907fc4e4816161",
+    "feature_sha256": "a96815f9371f20b8a0af1745665f2025cb0a74c690c586d9f8036943cc1356c4",
+    "checks": {
+      "seed": 714066179,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.284189904021332,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 57,
+    "seed": 331184313,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=331184313",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-057"
+    ],
+    "returncode": 0,
+    "seconds": 3.1524020050128456,
+    "raw_sha256": "e1634a2847e1970406de3243466239fac1a0b6189f65c813332d86f3dc24bf35",
+    "feature_sha256": "6b7b7d4b97b26c1deffca010d7ac9373bfe7997fab97f98cf06abdf3d41a09d4",
+    "checks": {
+      "seed": 331184313,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.6035735180194024,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 58,
+    "seed": 307212215,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=307212215",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-058"
+    ],
+    "returncode": 0,
+    "seconds": 3.9202851449954323,
+    "raw_sha256": "ecb7f9346bb1aca21b83fc450bfec8700c777eb4686def4aebb094167b2777e5",
+    "feature_sha256": "58d4d28efb4b9a32bd7170ebd500e7a9ad082be0b68238c837ff571865e7ebc2",
+    "checks": {
+      "seed": 307212215,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.346875766990706,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 59,
+    "seed": 1321198207,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1321198207",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-059"
+    ],
+    "returncode": 0,
+    "seconds": 3.4401429659919813,
+    "raw_sha256": "7c4113e8e2e43d3e13eac8079a7e3599b2fd701ccf2fc54b9168a5e3adb86663",
+    "feature_sha256": "1fffd2ec15884a995294e551e48c8dfe50adc5b6790b6fe7b2c9cec4e8ea32f7",
+    "checks": {
+      "seed": 1321198207,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.8960702540061902,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 60,
+    "seed": 922603013,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=922603013",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-060"
+    ],
+    "returncode": 0,
+    "seconds": 3.7660550069995224,
+    "raw_sha256": "bd2b084f85fa20e9101794a2ad1627afdbc69899f9b4347be95eee4bd3d5d91e",
+    "feature_sha256": "b8fe66616a7e2c607daa3322dcbeaca3456c380e1e447c30615128e5d059d5bd",
+    "checks": {
+      "seed": 922603013,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.22149642201839,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 61,
+    "seed": 313784543,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=313784543",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-061"
+    ],
+    "returncode": 0,
+    "seconds": 3.064339081000071,
+    "raw_sha256": "e76d4caafdf853f1899b6ee0519338492f64d5cf09cd79a718672ea5a62598d6",
+    "feature_sha256": "0a4018ab88c37f288a63a46641301c9e56a17d0f6f7a0691655ea8c2d4d10de2",
+    "checks": {
+      "seed": 313784543,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.5540243900031783,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 62,
+    "seed": 1191875156,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1191875156",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-062"
+    ],
+    "returncode": 0,
+    "seconds": 4.427194995980244,
+    "raw_sha256": "c1f9473b1aa4d0f72c244a16c9c58bb1d83ff8820b21a5ec5c5d7c9da89fff10",
+    "feature_sha256": "88a06149339ee89faf76fd1e8ad14e491d1675faaa9f56f00d0c56a6228c8cb9",
+    "checks": {
+      "seed": 1191875156,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.944336471991846,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 63,
+    "seed": 1116098221,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1116098221",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-063"
+    ],
+    "returncode": 0,
+    "seconds": 3.101895441999659,
+    "raw_sha256": "bf33a8f608d12febe952379f7d7bfc541364c60e34674459da404953e01df0b1",
+    "feature_sha256": "7fdd2af1531d7c15ead02ec0871071c56f8d81b6206cbaaf5501a6b870d7d694",
+    "checks": {
+      "seed": 1116098221,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.597605519986246,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 64,
+    "seed": 923283924,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=923283924",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-064"
+    ],
+    "returncode": 0,
+    "seconds": 3.4871387510211207,
+    "raw_sha256": "2ba51952772f862afe58eba978c931013b10495d72330e3891a6c41e87c14890",
+    "feature_sha256": "b422fbff942aef1baf2528e4ba49583a61aef9f3fba9f1fc2978e6acaeca31d4",
+    "checks": {
+      "seed": 923283924,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.9232918240013532,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 65,
+    "seed": 792136595,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=792136595",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-065"
+    ],
+    "returncode": 0,
+    "seconds": 2.7444556150003336,
+    "raw_sha256": "aa9f64f84289aa9db1d6466c40e40931d057c18e998da60501d4f70f2aa96029",
+    "feature_sha256": "0d7c706e17e726fa17d9d6586212b65b60c2d5233c2ae293a2df4159d593100f",
+    "checks": {
+      "seed": 792136595,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.269940420985222,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 66,
+    "seed": 1889830303,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1889830303",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-066"
+    ],
+    "returncode": 0,
+    "seconds": 4.139625825977419,
+    "raw_sha256": "f771b92cefa05994d00ef264d4700bbff160995abcf1388c4bb4574a2e9ee4e4",
+    "feature_sha256": "f3b95ae226436524a6e9c531d2577400e5865ad835ef80a6d3b8bb140c581ea5",
+    "checks": {
+      "seed": 1889830303,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.681959623994771,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 67,
+    "seed": 639580695,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=639580695",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-067"
+    ],
+    "returncode": 0,
+    "seconds": 3.4632619640033226,
+    "raw_sha256": "f6fd41ea811c9a5f91721263a8ee16674917791790de3338b69062e68fe7abd0",
+    "feature_sha256": "e156e094fb3f3c5089ef8e69519e676bea18e64b3b560d529db86cf828e94734",
+    "checks": {
+      "seed": 639580695,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.9852945070015267,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 68,
+    "seed": 311508995,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=311508995",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-068"
+    ],
+    "returncode": 0,
+    "seconds": 3.4132737169857137,
+    "raw_sha256": "8c444c1d5077637354fa1682108232bab3c8a3ac6be4c04cbea327f5e49cb6c4",
+    "feature_sha256": "7e867554f638471d7ae2e5dcfc9aa7d37a2fd780eeb21ed8eca5f21cff6c3100",
+    "checks": {
+      "seed": 311508995,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.8901002779894043,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 69,
+    "seed": 316916300,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=316916300",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-069"
+    ],
+    "returncode": 0,
+    "seconds": 4.100889046007069,
+    "raw_sha256": "dbc4d738191853ee217f2b6dadc22641213c7bc537139ec16841a903704884d9",
+    "feature_sha256": "45a2986f23a15ba6729166c1caa2790f85392c82548702984aa091b83041dff1",
+    "checks": {
+      "seed": 316916300,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.514012041006936,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 70,
+    "seed": 721437736,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=721437736",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-070"
+    ],
+    "returncode": 0,
+    "seconds": 2.7474310979887377,
+    "raw_sha256": "afd2bbac7876e73108ff0064f1f0aec6d8349987283f086540dad55ab01bf118",
+    "feature_sha256": "c461daecb91ea14ffd6530356ea3d3088afd458feb87848f6e10568bf099d048",
+    "checks": {
+      "seed": 721437736,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.195170994004002,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 71,
+    "seed": 699137531,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=699137531",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-071"
+    ],
+    "returncode": 0,
+    "seconds": 4.812747821997618,
+    "raw_sha256": "ae93e69285d93913e9973360b654ddec89dcc32bda2ac4eed159d58206537aa3",
+    "feature_sha256": "4dc618b28ecc0c254d23e4e55373120abae09e725b87e81da54990093fab4fde",
+    "checks": {
+      "seed": 699137531,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.269357302982826,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 72,
+    "seed": 690996472,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=690996472",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-072"
+    ],
+    "returncode": 0,
+    "seconds": 4.178994821006199,
+    "raw_sha256": "aa063ee19a3a639ced1cf616e1973a43393807e10c573bf032652ab6e9b52350",
+    "feature_sha256": "4efdbe5388a0f035a36932e6ddbb49d6b879ded4900fc8f6cc6e44e3092b9448",
+    "checks": {
+      "seed": 690996472,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.718386883003404,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 73,
+    "seed": 362673861,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=362673861",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-073"
+    ],
+    "returncode": 0,
+    "seconds": 3.096872862020973,
+    "raw_sha256": "dde88a4a87a8d9c23ad7b54dff7e36cf5834391a4ce67939c78488cf1ecdac66",
+    "feature_sha256": "9669251b1d71ea58e29eaaa0ef1f737357103ef75ed5d05df64f5a1a19d121e5",
+    "checks": {
+      "seed": 362673861,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.577267295011552,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 74,
+    "seed": 574065867,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=574065867",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-074"
+    ],
+    "returncode": 0,
+    "seconds": 4.80391777298064,
+    "raw_sha256": "7ab954702ab3ea24198c75dc025ab6e2bc439914bcb5d08aac216cd1a3c9f33e",
+    "feature_sha256": "66076c733236acf57b2e7b53f6aee4ba54e4f3e1de41aacf02e65d48cb5ddaa0",
+    "checks": {
+      "seed": 574065867,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.236858655989636,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 75,
+    "seed": 2106997567,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=2106997567",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-075"
+    ],
+    "returncode": 0,
+    "seconds": 2.7827522809966467,
+    "raw_sha256": "ec6df7fd8983ab9f502fa44a590f2a8cd578a2cfeaab3d3f16e3c9a3001e2e3f",
+    "feature_sha256": "c10fae35e2c0f80c976f777b347b7f844d5b0a436b702b5b0d7c6de86c046e56",
+    "checks": {
+      "seed": 2106997567,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.2509984439820983,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 76,
+    "seed": 1430650083,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1430650083",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-076"
+    ],
+    "returncode": 0,
+    "seconds": 4.887143949978054,
+    "raw_sha256": "e9cf92efea3222f5b9855944b9d7fedc5d21d811dcd1012ed70ae5d0d8242755",
+    "feature_sha256": "c00c0a9ab383e64106ae959f6033f5d8bd4dad583d4415e9ef8bdd84f6556c4c",
+    "checks": {
+      "seed": 1430650083,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.336270599975251,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 77,
+    "seed": 703155674,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=703155674",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-077"
+    ],
+    "returncode": 0,
+    "seconds": 4.963772174989572,
+    "raw_sha256": "5f68dfc0c7de11004680523e3d9353520e75be5cd9a55d5cbc3663d9ba2b7da4",
+    "feature_sha256": "79d71890b059490668b7208064437b20693702a0569d76499248f5c24ccc17ea",
+    "checks": {
+      "seed": 703155674,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.435751430981327,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 78,
+    "seed": 552998978,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=552998978",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-078"
+    ],
+    "returncode": 0,
+    "seconds": 3.213306333986111,
+    "raw_sha256": "a67f04a94a693b4a719ab3394b56d40d5827585d63a05549d9d6e9675a1933df",
+    "feature_sha256": "167ebf8ed68f605d12a12ce5ced34165c30cf8a785a93c2d53564a10cad00754",
+    "checks": {
+      "seed": 552998978,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.6662494859774597,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 79,
+    "seed": 874401077,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=874401077",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-079"
+    ],
+    "returncode": 0,
+    "seconds": 4.686999299010495,
+    "raw_sha256": "51a1cbf3c88545194913d9f5ad9f23fe5140a0836072c1d7671f15dc579948ad",
+    "feature_sha256": "86c33699c6d3fd2817b914dbb0f258dab08232ccae6a5e10d2c30c9552a1b436",
+    "checks": {
+      "seed": 874401077,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.195325699984096,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 80,
+    "seed": 1159229605,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1159229605",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-080"
+    ],
+    "returncode": 0,
+    "seconds": 2.46400568401441,
+    "raw_sha256": "6eee6cc85415922e0c49877bc7b44af48d30ede77490cf0258a491a425cdfca1",
+    "feature_sha256": "f613f42d7893993456e90ed6f7215210d70059aa026979d6a935e04677992a6a",
+    "checks": {
+      "seed": 1159229605,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 2.9340714380086865,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 81,
+    "seed": 1122334703,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1122334703",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-081"
+    ],
+    "returncode": 0,
+    "seconds": 2.113156245002756,
+    "raw_sha256": "20209483ed96d26ce715d68690a56eee8214758933b13906a8af5e895693141b",
+    "feature_sha256": "c4cb2ec9e44e1180933d94359b222cfd2a55ade63cf56108c81721a3b3bb608c",
+    "checks": {
+      "seed": 1122334703,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 2.6439889750035945,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 82,
+    "seed": 1401037965,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1401037965",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-082"
+    ],
+    "returncode": 0,
+    "seconds": 3.407753818988567,
+    "raw_sha256": "4707926bfb324eaa1a97c3ed404ce572ad03a1856482b11fe1e7211e90dbc50f",
+    "feature_sha256": "6bb3449b459a09d909b240b649b6247ad59d755703879770bbada0d0c9f2efad",
+    "checks": {
+      "seed": 1401037965,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.835387033992447,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 83,
+    "seed": 399426344,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=399426344",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-083"
+    ],
+    "returncode": 0,
+    "seconds": 3.4720325949892867,
+    "raw_sha256": "254d8fa51ef5b92ce6d1aa8f4d6bc9eed08b03b9ad12d8ea581af249f572723e",
+    "feature_sha256": "ed14a5893b912364a753ba5dd70167f70bc5f7d05b10f6dcb37ee15eb858c787",
+    "checks": {
+      "seed": 399426344,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.894485413999064,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 84,
+    "seed": 756998730,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=756998730",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-084"
+    ],
+    "returncode": 0,
+    "seconds": 3.48715997900581,
+    "raw_sha256": "f7b483090a6f8f06e57d87be9c25372f75197f4e38f758751fa712f3db9dfea4",
+    "feature_sha256": "86bcb6e2794749cbab4151276b3bc51fc54a5ea20130e22bab84d2ac1f0e4805",
+    "checks": {
+      "seed": 756998730,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.940961365995463,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 85,
+    "seed": 1051685067,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1051685067",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-085"
+    ],
+    "returncode": 0,
+    "seconds": 4.100758241984295,
+    "raw_sha256": "33fbaec45ed4c38f752b1e8846720335214c3d84ef9967aff7c1ff8292552177",
+    "feature_sha256": "aa46c5c49ee21f9ad6f9d97c5c38b7723c8c3e68d14add2af460cd7321b14062",
+    "checks": {
+      "seed": 1051685067,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.52219031797722,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 86,
+    "seed": 1105804077,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1105804077",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-086"
+    ],
+    "returncode": 0,
+    "seconds": 3.4223814610159025,
+    "raw_sha256": "e1e60d0b805ef1a654c214cc3123dd25d9c5f8713c6ab62cfea9ada75fd91ebc",
+    "feature_sha256": "c5dc4d16fd5aa74089b4f12c6b289f469e78260311b7110440092df7071096fa",
+    "checks": {
+      "seed": 1105804077,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.8451314510020893,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 87,
+    "seed": 274016791,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=274016791",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-087"
+    ],
+    "returncode": 0,
+    "seconds": 2.8100516909908038,
+    "raw_sha256": "b5508a790dd1ecaba626518456332377b92173b35f137d871a48bb05412f7d83",
+    "feature_sha256": "9083aa91e01650dc14496788fe9342d33355ab6ce346b4d34b8903c39f300dfa",
+    "checks": {
+      "seed": 274016791,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 3.2351453119772486,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 88,
+    "seed": 1024351180,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1024351180",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-088"
+    ],
+    "returncode": 0,
+    "seconds": 4.807738980016438,
+    "raw_sha256": "542ef9859c219582c3ca9299c0d8518b233d53591508c49c53905ea428e10eae",
+    "feature_sha256": "f19b7d966fc7ce8d84d7e711c2056aa737d70c2c94a2ca5d0db03826f57e29f7",
+    "checks": {
+      "seed": 1024351180,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.255688834004104,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 89,
+    "seed": 430244190,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=430244190",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-089"
+    ],
+    "returncode": 0,
+    "seconds": 4.183065660996363,
+    "raw_sha256": "1bc0fedceb33c85c57298f2df061e736a4e608ca3dbaf8f700061a8ad5b96399",
+    "feature_sha256": "597307a0e4b30e43887b9da9b3c4fc0e23236b1c2a84aea671f5e420d7c118bf",
+    "checks": {
+      "seed": 430244190,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.690588202007348,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 90,
+    "seed": 487252616,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=487252616",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-090"
+    ],
+    "returncode": 0,
+    "seconds": 4.202643836993957,
+    "raw_sha256": "d3b2f4d6b9147547b514c3953451ded2b71e84bd6a31a25d3e86451684d22031",
+    "feature_sha256": "e940fbee6922296b1ced56d35200da3c78d491df3272182f78f9ec62dbbfc081",
+    "checks": {
+      "seed": 487252616,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.621001322986558,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 91,
+    "seed": 1319621619,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1319621619",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-091"
+    ],
+    "returncode": 0,
+    "seconds": 2.097274806990754,
+    "raw_sha256": "467002d1394bae03fa045c22f3374b3ea94bad71e98197827554d91675208ca1",
+    "feature_sha256": "0e38cffaffb5b40bfe6d68be398909493fe9de567b6a75a6a57864985e78cf0a",
+    "checks": {
+      "seed": 1319621619,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 2.6084559359878767,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 92,
+    "seed": 2120977556,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=2120977556",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-092"
+    ],
+    "returncode": 0,
+    "seconds": 2.432615811994765,
+    "raw_sha256": "5bd931ea19793a73b40b4bcc3b978bc425a4c0f9b2d6cb6a5169bde81232d5f2",
+    "feature_sha256": "6ea3dbf756d5ff65e03b2a485d2e5d2b5a0b2717d61a8fe9faace0860296360c",
+    "checks": {
+      "seed": 2120977556,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 2.8676351440080907,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 93,
+    "seed": 1926751770,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1926751770",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-093"
+    ],
+    "returncode": 0,
+    "seconds": 4.846708780998597,
+    "raw_sha256": "addd017567b1f642e8b09e80c54ca4d4579802df1cfaf02a0e609f57cfde777a",
+    "feature_sha256": "adf37be0324e119b59ea37cca3a0e2107c79d8533785a55d1ae20046d15aaf62",
+    "checks": {
+      "seed": 1926751770,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.281695671990747,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 94,
+    "seed": 814401127,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=814401127",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-094"
+    ],
+    "returncode": 0,
+    "seconds": 2.08014434701181,
+    "raw_sha256": "16dcfb7683e5fd1b0b9dd0c0df464bc4fb247698977ed8385932f95a3cf99bf2",
+    "feature_sha256": "094ee143bf91c3313a3231c79fa359b22a06c4cd455527656e2ab7b101264222",
+    "checks": {
+      "seed": 814401127,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 2.5779951410077047,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 95,
+    "seed": 1700150302,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1700150302",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-095"
+    ],
+    "returncode": 0,
+    "seconds": 2.4369590360147413,
+    "raw_sha256": "619df250e6f9d49f106e18226315636101f94c3565d78e925d3f2469ffc44237",
+    "feature_sha256": "dccc315e60e9792099a7d73a45222978186ba257b2c6ca751664b22430fea953",
+    "checks": {
+      "seed": 1700150302,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 2.863064494013088,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 96,
+    "seed": 530788618,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=530788618",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-096"
+    ],
+    "returncode": 0,
+    "seconds": 4.868874367995886,
+    "raw_sha256": "610cb3aec4939bf5f79ea6e9c95a31ce099f5023bc035d82c9ce796974920b05",
+    "feature_sha256": "be20a6de810b272492224bc973eb25ec417799e36d746c08298f5a4fb53c3506",
+    "checks": {
+      "seed": 530788618,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.333112260996131,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 97,
+    "seed": 1773660274,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1773660274",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-097"
+    ],
+    "returncode": 0,
+    "seconds": 4.188298409018898,
+    "raw_sha256": "434e7ef20ad2cf55621b1095f046dbf6eb53bce044e5078cad29085bc69ca8e8",
+    "feature_sha256": "479e1ff478b58a2eb76daa2aad814e10a77ac0f8fdd59d6cd828c075e6aa3334",
+    "checks": {
+      "seed": 1773660274,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.657398448995082,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 98,
+    "seed": 1597725020,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1597725020",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-098"
+    ],
+    "returncode": 0,
+    "seconds": 3.836424764012918,
+    "raw_sha256": "302479c3672786b7477c0e33695accc8c7e5dfb02620a408a0bcac9c7db0fb0e",
+    "feature_sha256": "d349e6db6abf2227e08e0bf1970c68037a624dafb63d313b595abd6fc51c0039",
+    "checks": {
+      "seed": 1597725020,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 4.314844403997995,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 99,
+    "seed": 1459485800,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=1459485800",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-099"
+    ],
+    "returncode": 0,
+    "seconds": 5.183158859988907,
+    "raw_sha256": "66301cd5d58500476ae6de3004317c16ac04294db62062f1a53d176c618da3d0",
+    "feature_sha256": "5e60f9469368b0584f576dbcd9243b45c9b2b7a66686d069de1b3ce859905f56",
+    "checks": {
+      "seed": 1459485800,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 5.568308285000967,
+    "raw_bytes": 57241600
+  },
+  {
+    "environment": 100,
+    "seed": 2093082266,
+    "command": [
+      "/tmp/final-static-pfg7b9ot/static-map",
+      "--seed=2093082266",
+      "--positions=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/positions.txt",
+      "--output=/home/karl/mw2026/Multimedia_Wireless2026/Final/results/maps-100-v1/environment-100"
+    ],
+    "returncode": 0,
+    "seconds": 2.08336256101029,
+    "raw_sha256": "283faa50aec8ea06e9874ab1a9fb39ed92a95129f7c6ddbd96b3d9bedb808868",
+    "feature_sha256": "0a18f969d242b819a13f0264b8cf29d59848e2dfae8b8ef5bde6b031cd98185e",
+    "checks": {
+      "seed": 2093082266,
+      "run": 1,
+      "positions": 1118,
+      "antennas": 32,
+      "tones": 100,
+      "spectrum_checks": 3,
+      "max_spectrum_error": 0
+    },
+    "feature_generation_seconds": 2.5109273390262388,
+    "raw_bytes": 57241600
+  }
+]

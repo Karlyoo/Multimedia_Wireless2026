@@ -1,0 +1,53 @@
+{
+  "origin_configuration_sha256": "93a0dc2162cf3fac4c56269b2acd598c63006097fcb26ed4ed2c3520587face9",
+  "tasks": [
+    {
+      "environment": 1,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-001-interior-model-101",
+      "original_result_sha256": "18727eb0c433d27b621495b915ad44293a89293b132283e8cfffc14a1f700eeb"
+    },
+    {
+      "environment": 2,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-002-interior-model-102",
+      "original_result_sha256": "ed3c20d4f50e89dd8c7981ac36dac6f93133a51b6847d27194f4fd2ce7d36bfc"
+    },
+    {
+      "environment": 3,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-003-interior-model-103",
+      "original_result_sha256": "8fd6e4b9f7d305576b9929dc8df0d69819ac081887ddc8f3bc12bb762daf8eb6"
+    },
+    {
+      "environment": 4,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-004-interior-model-104",
+      "original_result_sha256": "30dd6ccf46ab43df0ded68430c0c9d3aeab42bab5e7f4399c1cda865f11ff566"
+    },
+    {
+      "environment": 5,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-005-interior-model-105",
+      "original_result_sha256": "fe7d685413a257b77ef8e3b9aa49400b6c9864586b82f96602f022feb957e24d"
+    },
+    {
+      "environment": 6,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-006-interior-model-101",
+      "original_result_sha256": "be546c7f201f1d1f5a40779299fcc4c597fce467f82f346a95d104c16b13e383"
+    },
+    {
+      "environment": 7,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-007-interior-model-102",
+      "original_result_sha256": "84157418ddf6c455ae3bc7047404af87fc603ab6f2864c17679c875cb4bd0707"
+    },
+    {
+      "environment": 8,
+      "split": "interior",
+      "source": "/home/karl/mw2026/Multimedia_Wireless2026/Final/results/models-small-100-v1/environment-008-interior-model-103",
+      "original_result_sha256": "346c7e7323ed4c711082cda2bd495656e219251326d34a2dd94d0510a3e10d4b"
+    }
+  ]
+}

@@ -1,1 +1,4 @@
 A4/**/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+Final/**/*.csv -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
+Final/**/*.pdf binary
+Final/**/*.md whitespace=-blank-at-eol,-blank-at-eof

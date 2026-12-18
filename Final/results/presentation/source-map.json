@@ -1,0 +1,353 @@
+{
+  "template_sha256": "0e1028a8c62be2091845e8d76813d255723a8467a4101075b825b1c422f9b390",
+  "slides": [
+    {
+      "slide": 1,
+      "title": "One claim",
+      "template_slide": 4,
+      "seconds": 30,
+      "words": 35,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "results/models-edge-100-v1/summary.json": "c23526364c5bc49e9370c74775c258a8a6f8558a4358606d118fa11837e0254b",
+        "results/residual-diagnostics.json": "872fd0b6e91ed5637cfd8502a6c665b3e1f71d2f397872742c89554b24af5b76"
+      },
+      "notes_sha256": "d0643331dc90e097e22ae84f54c67247d279354a2dc8d071636f071f446e2187"
+    },
+    {
+      "slide": 2,
+      "title": "What remains open?",
+      "template_slide": 6,
+      "seconds": 60,
+      "words": 26,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "../A3/proposal.md": "1d246c7464c1e004c75395fd6728f41d72341075ab7cf0f8392aff3ef76dce7e",
+        "../A4/study_note.md": "7a38b67c3c6e35b54c814e991ffef75357d9b6ad89c57671ecaa488e2e2cd47a",
+        "src/report_template.md": "7575974984137e67182e89388e9875397c568c76bb359ca5b22e1986660ab941"
+      },
+      "notes_sha256": "87fa0477077b8228fbcf412fe4ec4cc58cc4299f5fbe3758e283317cae4fefc8"
+    },
+    {
+      "slide": 3,
+      "title": "System and metric",
+      "template_slide": 7,
+      "seconds": 90,
+      "words": 30,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "results/maps-100-v1/configuration.json": "7d6b3f267b1deb5d3430cca857360b47681b62d4705d507ae1edb72ca254866f",
+        "config/simulation-seeds.json": "715ff4f7334c3535c22f600343c94dfd64373a7c54e7b70e4c9ced79745069f9",
+        "src/static-map.cc": "d18c8ec34a4df08fc8329f4def024f689723d5e4f14867ab831b39747ca43c39",
+        "src/train-models.py": "2fd919d0c92f49a2b9d9a6adfdf09246052a25905842c7139b097dc2e94e7b0e"
+      },
+      "notes_sha256": "5bda6de9bf6d975dde3dad98082678a88d1d0e582cd9d41b755a9b51f48f62d4"
+    },
+    {
+      "slide": 4,
+      "title": "A4 baseline: agreement has limits",
+      "template_slide": 8,
+      "seconds": 90,
+      "words": 33,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "../A4/reference/figure7-source.png": "675dd27830579a5139689f4222469225b7556fa293667c0966e9862363b9c7ab",
+        "../A4/reference/provenance.json": "866894dd19359ef6dbe19b321f359b8f4c217f744d2b83c1e5b1605a80c76d4f",
+        "../A4/results/full/los/run-01/correlation.csv": "e64d4a157604d01a771399c8a9231d763392b079b7fdab552e200311aa40cc36",
+        "../A4/src/analyze.py": "e9249df345738363a3814604f07c46dd9f13ede370793d5c2d8aa17332b45fbd",
+        "../A4/study_note.md": "7a38b67c3c6e35b54c814e991ffef75357d9b6ad89c57671ecaa488e2e2cd47a"
+      },
+      "notes_sha256": "5b616280b0871447bc84d718bfd8056650691b78e1342dbf609873250b90bd3f"
+    },
+    {
+      "slide": 5,
+      "title": "What changed?",
+      "template_slide": 9,
+      "seconds": 120,
+      "words": 29,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "src/train-models.py": "2fd919d0c92f49a2b9d9a6adfdf09246052a25905842c7139b097dc2e94e7b0e",
+        "results/models-edge-100-v1/configuration.json": "4b32190542eaed87fb2684465ad2aeda1914f35aac90ca7d505e0901a31bb252",
+        "PRD.md": "91210252d6ae09f46a0ee7e8b3dbf4cc545c2b55a9094fbbb4f24468f00024b1"
+      },
+      "notes_sha256": "36fc234610265fccc74bd7fd91f7a7be2c79a6d2d60ed787a3324e316bd95005"
+    },
+    {
+      "slide": 6,
+      "title": "Edge error falls by 68.6%",
+      "template_slide": 10,
+      "seconds": 90,
+      "words": 27,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "results/models-edge-100-v1/summary.json": "c23526364c5bc49e9370c74775c258a8a6f8558a4358606d118fa11837e0254b",
+        "results/models-edge-100-v1/per-environment.csv": "2f8eb138acc39b94554546ab9e8a795d232e46d3171d1642956f64de215db3d3",
+        "results/models-edge-100-v1/validation.json": "ddaa2d457ae383ef4aa05a2fec701bca23e105b6ed308218f4b73997a8566baf"
+      },
+      "notes_sha256": "6392b08b78f6990ed247e5df7618b057de5a51c8fe0b5c9c697b91caf3129b15"
+    },
+    {
+      "slide": 7,
+      "title": "Four budgets, one fixed test",
+      "template_slide": 11,
+      "seconds": 60,
+      "words": 29,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "results/sweep-100-v1/summary.json": "010791f263ff9cb8c023bb5e372d3a74663a9442a60c522bd25fe7687b56fbbf",
+        "results/sweep-100-v1/protocol.json": "de73655e54f1bc6141bc4986f23ce4b0652b5140adc00eb8bebb6330a061d2ec",
+        "src/sweep_common.py": "15f1240e9bebf954c3d72fff1da4b1a78d5e164df2c148b4945cd4a4a0283030",
+        "src/analyze-sweep.py": "9f18fc3bbe8555c76bb1b978261fd317a0f973c94a6f06ce060cf7316bb31819"
+      },
+      "notes_sha256": "bef0a948d2b40b43bbe659d14125945fdb1130033e8daa08a8d05fe3f82948bd"
+    },
+    {
+      "slide": 8,
+      "title": "Elsewhere, and at what cost?",
+      "template_slide": 13,
+      "seconds": 90,
+      "words": 34,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "results/sweep-100-v1/summary.json": "010791f263ff9cb8c023bb5e372d3a74663a9442a60c522bd25fe7687b56fbbf",
+        "results/sweep-100-v1/protocol.json": "de73655e54f1bc6141bc4986f23ce4b0652b5140adc00eb8bebb6330a061d2ec",
+        "results/residual-diagnostics.json": "872fd0b6e91ed5637cfd8502a6c665b3e1f71d2f397872742c89554b24af5b76",
+        "results/models-edge-100-v1/summary.json": "c23526364c5bc49e9370c74775c258a8a6f8558a4358606d118fa11837e0254b"
+      },
+      "notes_sha256": "35f9d453b8c9fc9a92cff6e63a706dce38f682672270274c8523347b2add8efa"
+    },
+    {
+      "slide": 9,
+      "title": "Student and AI",
+      "template_slide": 14,
+      "seconds": 60,
+      "words": 26,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "src/validate-report.py": "faa5aa164b6563dd09fa79f84ce51549a1ea4caf0ce862e55d032548548bd18d",
+        "results/report-validation.json": "67516aaeeef69e9454f43efb4689b2a88617b6bf8c5c1d219caed766712ff85c",
+        "results/consistency-v2/validation.json": "bb87f89968cf8d1c4698f8efb4bf4c6c3bb3184111274d47ba06c6ba31fc8b0a",
+        "PRD.md": "91210252d6ae09f46a0ee7e8b3dbf4cc545c2b55a9094fbbb4f24468f00024b1"
+      },
+      "notes_sha256": "574c5a237f0d494bf3826ebf62bf9f840f335af74c1e3390ed6da46c69d89fec"
+    },
+    {
+      "slide": 10,
+      "title": "Claim and limits",
+      "template_slide": 15,
+      "seconds": 30,
+      "words": 37,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "results/models-edge-100-v1/summary.json": "c23526364c5bc49e9370c74775c258a8a6f8558a4358606d118fa11837e0254b",
+        "results/residual-diagnostics.json": "872fd0b6e91ed5637cfd8502a6c665b3e1f71d2f397872742c89554b24af5b76",
+        "report.md": "5844b9179888066892410b56efde2419739e045761a5297ba24796ffcc0df53a"
+      },
+      "notes_sha256": "d43ee43aa4b14ab508c40071b6c13199eb91a9c00dc3442de85b2e999230356d"
+    },
+    {
+      "slide": 11,
+      "title": "References and sources",
+      "template_slide": 16,
+      "seconds": 0,
+      "words": 62,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "../A4/reference/provenance.json": "866894dd19359ef6dbe19b321f359b8f4c217f744d2b83c1e5b1605a80c76d4f",
+        "config/simulation-seeds.json": "715ff4f7334c3535c22f600343c94dfd64373a7c54e7b70e4c9ced79745069f9",
+        "results/maps-100-v1/build.json": "f2ddb5c5b3b3fa01d27db114b50e685cd5a8bdb75aac4463b0f73eb4e74f8934"
+      },
+      "notes_sha256": "9978b7403ad8ba7c9a261aa3d646ef6b50879965cd0c16c4cbf995295eb1a2e2"
+    },
+    {
+      "slide": 12,
+      "title": "B1 Parameters and seeds",
+      "template_slide": 17,
+      "seconds": 0,
+      "words": 54,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "config/simulation-seeds.json": "715ff4f7334c3535c22f600343c94dfd64373a7c54e7b70e4c9ced79745069f9",
+        "results/maps-100-v1/configuration.json": "7d6b3f267b1deb5d3430cca857360b47681b62d4705d507ae1edb72ca254866f",
+        "results/models-edge-100-v1/configuration.json": "4b32190542eaed87fb2684465ad2aeda1914f35aac90ca7d505e0901a31bb252"
+      },
+      "notes_sha256": "fb6d12d7ea63b04ad0aa8793627286e6c7687adf17c5dd4847111de67e449b1f"
+    },
+    {
+      "slide": 13,
+      "title": "B2 Code and the RF bound",
+      "template_slide": 18,
+      "seconds": 0,
+      "words": 45,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "src/train-models.py": "2fd919d0c92f49a2b9d9a6adfdf09246052a25905842c7139b097dc2e94e7b0e",
+        "results/residual-diagnostics.json": "872fd0b6e91ed5637cfd8502a6c665b3e1f71d2f397872742c89554b24af5b76",
+        "src/analyze-residuals.py": "ec0a4fca93ff3362779133bc668b5114675b66f9eee5a50db3c639eb46e6bf75"
+      },
+      "notes_sha256": "f6e94fd7bffe245b883769a2a9a0c127475042190d8ab43f9c8e18b2cae20954"
+    },
+    {
+      "slide": 14,
+      "title": "B3 Negative hybrid and costs",
+      "template_slide": 19,
+      "seconds": 0,
+      "words": 44,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "results/models-edge-100-v1/summary.json": "c23526364c5bc49e9370c74775c258a8a6f8558a4358606d118fa11837e0254b",
+        "results/models-interior-100-v2/summary.json": "3b9ee71a847bc26c970ccf560db7914d59ee9031e44ff995b07913b934a61709",
+        "results/residual-diagnostics.json": "872fd0b6e91ed5637cfd8502a6c665b3e1f71d2f397872742c89554b24af5b76"
+      },
+      "notes_sha256": "dfc3c241a9b87cf4f9d300432619de8191fcae442bd0e44c14a08645e0b974a5"
+    },
+    {
+      "slide": 15,
+      "title": "B4 Spatial holdouts",
+      "template_slide": 20,
+      "seconds": 0,
+      "words": 19,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "results/models-interior-100-v2/summary.json": "3b9ee71a847bc26c970ccf560db7914d59ee9031e44ff995b07913b934a61709",
+        "results/models-edge-100-v1/summary.json": "c23526364c5bc49e9370c74775c258a8a6f8558a4358606d118fa11837e0254b",
+        "results/sweep-100-v1/protocol.json": "de73655e54f1bc6141bc4986f23ce4b0652b5140adc00eb8bebb6330a061d2ec",
+        "src/train-models.py": "2fd919d0c92f49a2b9d9a6adfdf09246052a25905842c7139b097dc2e94e7b0e",
+        "src/sweep_common.py": "15f1240e9bebf954c3d72fff1da4b1a78d5e164df2c148b4945cd4a4a0283030"
+      },
+      "notes_sha256": "9ae2a7053762bf0e22ef5a5fc07d2727ddf7d444c71ffe66785b3522336af4bf"
+    },
+    {
+      "slide": 16,
+      "title": "B5 Simulator and evidence checks",
+      "template_slide": 21,
+      "seconds": 0,
+      "words": 42,
+      "min_font_pt": 24,
+      "source_sha256": {
+        "results/consistency-v2/validation.json": "bb87f89968cf8d1c4698f8efb4bf4c6c3bb3184111274d47ba06c6ba31fc8b0a",
+        "results/static-pilot-v1/validation.json": "9753e2428aaef80a4079f927b8e8296f8d7e517adf752283b15b6634fa13febe",
+        "results/maps-100-v1/independent-verification.json": "dafd36a0e787860d7dbba63845c13c4fe81ddc0cbbdbc0471151bcd5032c0171",
+        "results/models-edge-100-v1/checkpoint-verification.json": "3b47fb40e33c9fd4cef57a6014059a57fc8953fbce67b3f4bfb2f758693e2e17",
+        "results/sweep-100-v1/validation.json": "b04dac5f6df2f059a10bb58396c27af83f94218ac59dc44fc54b82cea06062c0"
+      },
+      "notes_sha256": "0ba15ee0507fedcd94a88aa6f212ad8763f1a704628bf78a01e6a52b34936745"
+    }
+  ],
+  "cost_result_sha256": {
+    "results/models-edge-100-v1/environment-038-edge-model-103/result.json": "5b9b0f44d17ae3d67580014f37373d797adab3e9b51e9af430cf880ab40e7e38",
+    "results/models-edge-100-v1/environment-086-edge-model-101/result.json": "d239fa6229c06d4679d7c43832d2c39cc464f2abd09b6409781b5e141981a26a",
+    "results/models-edge-100-v1/environment-047-edge-model-102/result.json": "4ced71cc2483a726f97145c087e334275f551d757137f0a8c3862704919bbfe9",
+    "results/models-edge-100-v1/environment-064-edge-model-104/result.json": "1737b9cbca66c7b21f83d189c13a1a279f8655d1c3a27478e81b7e93f29739ed",
+    "results/models-edge-100-v1/environment-015-edge-model-105/result.json": "0fc89970251e1d6dd9997d52b9236a1b0bb104d49bea24fcf01c472abbbb41de",
+    "results/models-edge-100-v1/environment-048-edge-model-103/result.json": "9aad19344d261bcfa1b2b7d68d5a9156599cf6d52944492789cd1710e4967ca6",
+    "results/models-edge-100-v1/environment-031-edge-model-101/result.json": "8092e09b86b59753434727238cc2d74d111fae3bfa2eda963d9af3967f2fba04",
+    "results/models-edge-100-v1/environment-052-edge-model-102/result.json": "2cf0cd2bda56235a763b837db543cb137ab2f02c247e7a62b49440244b405b7c",
+    "results/models-edge-100-v1/environment-063-edge-model-103/result.json": "b232b7d5538eeb89992e9558354ee75f6933f9c1b716c6d50d856e843171e7dc",
+    "results/models-edge-100-v1/environment-023-edge-model-103/result.json": "91378e04205118e317ae85ff4f166ae15b8fcb43aae88767c0c9324f9afdcb5f",
+    "results/models-edge-100-v1/environment-018-edge-model-103/result.json": "983c955f33cc91c840d5727daf043fec17b75a52a2593125ac91afe9a669080c",
+    "results/models-edge-100-v1/environment-098-edge-model-103/result.json": "fc7043000c10599139853f54776405468f950868f7190f459cb6b68763a0eb53",
+    "results/models-edge-100-v1/environment-042-edge-model-102/result.json": "b0c625edb8e05d1a155a30ab1a595b3c94b3a5adfab54dd36f13411ecc89ba08",
+    "results/models-edge-100-v1/environment-037-edge-model-102/result.json": "5f2ab5347e832ad5c7fb08f8cc2ddbb6a07a10351643a2e8b3a1593495f4b6ef",
+    "results/models-edge-100-v1/environment-036-edge-model-101/result.json": "c86c8603ef4e1643f361a561b5b206af07e5fed60a32259ec9ebd2fa86628dd0",
+    "results/models-edge-100-v1/environment-022-edge-model-102/result.json": "31cd5a26ba979e78fe564980201ca9c0099f771eee69fc5bebf11d9b6e9b64fb",
+    "results/models-edge-100-v1/environment-095-edge-model-105/result.json": "25353712e7bfea1c1926a1e4a29e08ab6cb3dd7927a01eb38ed0e4edd48dbf62",
+    "results/models-edge-100-v1/environment-044-edge-model-104/result.json": "1449bf3efae39f3f277c14cf29d30db81c425adef3466b2b06e1a6eca370e99a",
+    "results/models-edge-100-v1/environment-067-edge-model-102/result.json": "60e41e9587b13089c26f90411c0b35bf84203b225fa66ac3aa7ccb86b2a32c99",
+    "results/models-edge-100-v1/environment-013-edge-model-103/result.json": "4243319d29be24b684b4bb4c2f2b933d0ebe29729dfdcf9ebefc63a6d448d4a1",
+    "results/models-edge-100-v1/environment-041-edge-model-101/result.json": "3fdf394cbf552448c54f1918b56c2d33a087d3f0c7934374ed5309ff1d8787da",
+    "results/models-edge-100-v1/environment-014-edge-model-104/result.json": "7b903fd3d27e9d652b8009d45e98a89fc979c9e092da72fb70b98c2417335a7e",
+    "results/models-edge-100-v1/environment-011-edge-model-101/result.json": "0de4f796105be07bb1de95b9eb03db969e612a8f5444f2f44c7d8c7f97769240",
+    "results/models-edge-100-v1/environment-091-edge-model-101/result.json": "fc7db0e41afea67d5701ad53c0f871d7b875dc8277eb13c6298659455143d641",
+    "results/models-edge-100-v1/environment-068-edge-model-103/result.json": "7e7fd0662321cc579fa3a6a85dde9af8dbc0f0bb44fdc047383c2a176a93d012",
+    "results/models-edge-100-v1/environment-093-edge-model-103/result.json": "2ddab1de73019cf3aeb9cbde4f6502e256f9b3a46eb254e227cd03318c2a9df3",
+    "results/models-edge-100-v1/environment-099-edge-model-104/result.json": "fe2e799b84b74e06f7ff365b4ed89282b9526dcf409937a43d2eb3408fec5cde",
+    "results/models-edge-100-v1/environment-021-edge-model-101/result.json": "25154c23484e5e5512216575662e4d5fd407659b45ff5170ed17d88a206d2e31",
+    "results/models-edge-100-v1/environment-010-edge-model-105/result.json": "d5b011da054128f2681b147234694a53eb5ab9c981159958da970d4cb3c78ab7",
+    "results/models-edge-100-v1/environment-051-edge-model-101/result.json": "e9966660e9cdd0fe8f46759b02ca89cdb2d00356c5aa67649aa1667ceae770f4",
+    "results/models-edge-100-v1/environment-072-edge-model-102/result.json": "a0378f5adf9bd35805d5e4298d5229eeae507fa1766475b7fb9255226d11ccdd",
+    "results/models-edge-100-v1/environment-070-edge-model-105/result.json": "a84c255aa3c60e5e455144d5636e3b45bf2439517e4a5d968ff6dd7047a896a5",
+    "results/models-edge-100-v1/environment-080-edge-model-105/result.json": "da4a4bff360c89d45df09377fa5d90b5a38f9c130ffee1c514ef05be27cc8a6e",
+    "results/models-edge-100-v1/environment-049-edge-model-104/result.json": "86fa3f35ba356eb5b3783ce45075866061ca2b7e347ef6ec65d2aa01b778762c",
+    "results/models-edge-100-v1/environment-026-edge-model-101/result.json": "ecceede347babcd07040b8b3ab1ac3d51407d9766175acc70c6f03fe0effda8a",
+    "results/models-edge-100-v1/environment-007-edge-model-102/result.json": "8932cf15489467d1ce067b1681a78db8578f7a0a20f7c2d790ab696c2980c676",
+    "results/models-edge-100-v1/environment-061-edge-model-101/result.json": "6dbb985b4d438b1a5548f843247e3c1708412eed78011e1b740fb892a11c8858",
+    "results/models-edge-100-v1/environment-054-edge-model-104/result.json": "8774561ab989112281e5992eb436e49b18d4a6ffbe5d024681cf9a944b73168b",
+    "results/models-edge-100-v1/environment-069-edge-model-104/result.json": "3d71e549e43e5cd14ca71526353b5ab32137d473662c613057e1972a79acfc3a",
+    "results/models-edge-100-v1/environment-090-edge-model-105/result.json": "9d81dacd459b2f7875904cd7a9b1b5e14db63ddb1ba48c1e07ce0aa973be6339",
+    "results/models-edge-100-v1/environment-076-edge-model-101/result.json": "c9beb72c13ab01aa7d2b8b37cf294a56602434ca1ad91fa95997c934320d55fe",
+    "results/models-edge-100-v1/environment-088-edge-model-103/result.json": "e9ad38c04b9cfa112784d6b5f395bd409a38ea6bab8fec899b12378d365b1645",
+    "results/models-edge-100-v1/environment-050-edge-model-105/result.json": "09f19a025eddba84ae1e7606aacdc45641c946c1dbef89af3236440da1deca01",
+    "results/models-edge-100-v1/environment-030-edge-model-105/result.json": "153cd5a786a7dbf6e63a626284fbd9f84210f12f866a5293e045100ba7ca49f6",
+    "results/models-edge-100-v1/environment-034-edge-model-104/result.json": "a1182b7c9b6cf5cd2538a19e23a189a38ddcf2513ffa9cc698aceaf14b546edd",
+    "results/models-edge-100-v1/environment-040-edge-model-105/result.json": "32f667a61abeaee46015a99a710527f60d14a6958ab349843092813b038ca156",
+    "results/models-edge-100-v1/environment-071-edge-model-101/result.json": "43880a599298c66924aa496f9406eaa5bb2686b7a6bb7c3da09df3d788c1f214",
+    "results/models-edge-100-v1/environment-089-edge-model-104/result.json": "faabaedbed8f452a833cb04905fb4ff375175c578efa16001b392a1ac3310048",
+    "results/models-edge-100-v1/environment-027-edge-model-102/result.json": "d759d59513a57995450bbb7feb36dd09a5a81baf8e21dd0eb3ed493af2f1c040",
+    "results/models-edge-100-v1/environment-016-edge-model-101/result.json": "addba41c07ba0a37c06832941b331e4b3d7d11d653a18959dc4a9853487aee9b",
+    "results/models-edge-100-v1/environment-002-edge-model-102/result.json": "50f4dc66c86958af0eecb6c9f33facfccacaeadf9ecd86456b1d6a4a7f1a94a5",
+    "results/models-edge-100-v1/environment-006-edge-model-101/result.json": "e2bffee396199f2a8b13af2c8eb006d516a3bab750c0bddbfda19b527d5e9451",
+    "results/models-edge-100-v1/environment-003-edge-model-103/result.json": "15791adf9bd00013d48ed8938550de47ebf5780336be565e8722312c62443614",
+    "results/models-edge-100-v1/environment-097-edge-model-102/result.json": "59acea7cbb3c3e95000d0e604aebb81d1fc51c132b88a0d1916594a0b59fc4cf",
+    "results/models-edge-100-v1/environment-035-edge-model-105/result.json": "148a9906167abb940f83e6e9249febb503b7e4b25c159cdada5da7f20c5c8f72",
+    "results/models-edge-100-v1/environment-001-edge-model-101/result.json": "9e82cb3330ac9406bb2721511a7e5a7abb5d2090e3d715520727513d0887882f",
+    "results/models-edge-100-v1/environment-025-edge-model-105/result.json": "c1f70ac19ef0ee8c899a18a082b55643967d3ba8b8e7a066ce5ea0e998d2cf38",
+    "results/models-edge-100-v1/environment-073-edge-model-103/result.json": "3ed3374666dd4fb4672f2f231bb5afa233d398f455817b4bef2227c4238b2030",
+    "results/models-edge-100-v1/environment-094-edge-model-104/result.json": "3a46c68ca3a6f4e8f74b5fecad78fe4427894d18fb9b7841a591f47f2a25e512",
+    "results/models-edge-100-v1/environment-055-edge-model-105/result.json": "5e8e76e6d1044029d92506f0ad7969469cd6e9950265caa02b8371de13aeb711",
+    "results/models-edge-100-v1/environment-082-edge-model-102/result.json": "87bf486bd404c59e86a407e6fc54e9c0336a72f98db1552c2e384ce61c1f33fe",
+    "results/models-edge-100-v1/environment-008-edge-model-103/result.json": "ab0088aaddec214c234b7408113d08984062885fb827e5363c71c21170aad892",
+    "results/models-edge-100-v1/environment-032-edge-model-102/result.json": "4e062e327139f1ac85aa0f391b5c7dc91dacbd1ccc590052527f9623c9219222",
+    "results/models-edge-100-v1/environment-096-edge-model-101/result.json": "537f60a85798b83f98585c8570103a45c4521793754f3f575b70988e13b9cec3",
+    "results/models-edge-100-v1/environment-078-edge-model-103/result.json": "ceb5cf1c44f5d8755bf138b9919e36437f6ae94e629612585a9900057c52e45d",
+    "results/models-edge-100-v1/environment-058-edge-model-103/result.json": "275a52484ce3397bf19ea77ac2851eede31fe40a90abfe37d7746e6445aac2f5",
+    "results/models-edge-100-v1/environment-057-edge-model-102/result.json": "ae5dbb3d3d25fb18d2ff0897f8254d76508f969d93c37c18c6116865b40835d1",
+    "results/models-edge-100-v1/environment-029-edge-model-104/result.json": "c29bca4132891faeba7d4fbcde35f986712ff8a4bf96a6ba978a624e89839472",
+    "results/models-edge-100-v1/environment-087-edge-model-102/result.json": "c7b3c732ffe2b60b2694378ce09cbeae6afb63e3ad9654b05075a59f643ece5b",
+    "results/models-edge-100-v1/environment-009-edge-model-104/result.json": "3831fef24b09613f1612332550c6b7ef86b80235a4e0b2f0b89c2ff1e2ae30e3",
+    "results/models-edge-100-v1/environment-092-edge-model-102/result.json": "83b29886d75d93e536e0b19e5fd4f1546c1e39a93cecb5b64dfc62dbce61ce7b",
+    "results/models-edge-100-v1/environment-017-edge-model-102/result.json": "08e6e8f841bd92cedf582cef36f57a6cc66c3536e1d68d940a0126712159518c",
+    "results/models-edge-100-v1/environment-075-edge-model-105/result.json": "b095faf42432a7091e54bf80e9d2b3b2237624bc285e0d0091670a42adf70ad7",
+    "results/models-edge-100-v1/environment-065-edge-model-105/result.json": "0e25083cf65559a4496fb5e47e0401da51581955493ac0dd1f11433c6378929d",
+    "results/models-edge-100-v1/environment-019-edge-model-104/result.json": "cd1b51d5cdb40b97f1aea7f0452321bffbbe7745f81fd1a095f9e7541fddf894",
+    "results/models-edge-100-v1/environment-079-edge-model-104/result.json": "4098b378a864003f14070bc7af810071b933f29c0bff600d7f2034aa2d522482",
+    "results/models-edge-100-v1/environment-077-edge-model-102/result.json": "44173d56dd40b65f9f6d018be6cb9d85b6880707d19d8336259f8d3406f9b852",
+    "results/models-edge-100-v1/environment-020-edge-model-105/result.json": "11f32229ef73d0fe0592ed9f30fb757eab0bd3b592a4c351b5ef72772d421b6d",
+    "results/models-edge-100-v1/environment-033-edge-model-103/result.json": "ce1e3a93820f990c0bed7b7ddb9fc1cac1bef47e44a1864286450e86d166ebe2",
+    "results/models-edge-100-v1/environment-046-edge-model-101/result.json": "86cb4091d1311c6cc3230b477b544baccb58c6d6c1109c0655292536a3aea0c0",
+    "results/models-edge-100-v1/environment-004-edge-model-104/result.json": "8c0192c4fcb843117980c63d04011fdd0a5720e50a6d38cf47ffe5d74fa7f773",
+    "results/models-edge-100-v1/environment-043-edge-model-103/result.json": "d70841c41a4925a239788fb10274b3de16ed3078ff1c860000601d3f86b24b66",
+    "results/models-edge-100-v1/environment-028-edge-model-103/result.json": "94193348ff0804629c827f0d6ea59709577957ef230b5a6a7170cf8282c6ee78",
+    "results/models-edge-100-v1/environment-085-edge-model-105/result.json": "5ed734bc9331267a5cb7190a78f6a9da60ed4a83524209ce59c17864844c68bc",
+    "results/models-edge-100-v1/environment-062-edge-model-102/result.json": "9f02e7ff66122fd8b3f73a5ebc447d305650da016ec2916da50ca0f9d983b1a2",
+    "results/models-edge-100-v1/environment-045-edge-model-105/result.json": "5b64f03ca1b1ec5e91894c8533072cd25106cebbfc2eb4d0810b9a6b56d94fc4",
+    "results/models-edge-100-v1/environment-024-edge-model-104/result.json": "69c2f4136f35f29ecb7573e124d7f6f56c60e9e6cbcdcf84f675af3714887a63",
+    "results/models-edge-100-v1/environment-074-edge-model-104/result.json": "b670f58e50a6ffd221104f4fd15530226eea27cfd1ff99453378b5c70d42a9f1",
+    "results/models-edge-100-v1/environment-012-edge-model-102/result.json": "a64a09ea1fb782a2e125f7ee62a82da36327cadc0e9b8558294a9385f794f6ca",
+    "results/models-edge-100-v1/environment-081-edge-model-101/result.json": "f0d2e6f14d81ddbbbb483c3ecac570b1e4cb8005918278558d47f3e67eae4b2b",
+    "results/models-edge-100-v1/environment-059-edge-model-104/result.json": "3228cd85a3da5154790910e9a231b1033eb602259203787cb2e7612736fe57e4",
+    "results/models-edge-100-v1/environment-039-edge-model-104/result.json": "ed5543a31fedf81a5275826c24bca1782bd86c8406c67cd28d0f121e4448b656",
+    "results/models-edge-100-v1/environment-053-edge-model-103/result.json": "ab358a3bc6cf79aa517fb3ba103d271ab878a6fd3cd60a2d8eefb1165875e564",
+    "results/models-edge-100-v1/environment-005-edge-model-105/result.json": "4721172f2e158cb25805fce00c25877825f199b476332850561899e2fd27d2e3",
+    "results/models-edge-100-v1/environment-056-edge-model-101/result.json": "404bdd7a14a583fddb489b19f619405e8e1cb7f60ea9838054ee6f3fde611fc3",
+    "results/models-edge-100-v1/environment-084-edge-model-104/result.json": "d678aa43df2dbce990ba52652a5db9e2183edc27afd71a3d1e2c6db1b4f89633",
+    "results/models-edge-100-v1/environment-060-edge-model-105/result.json": "1a7af062edeff97c5360ccac975262144130c1719bae9c8575fe7825102db474",
+    "results/models-edge-100-v1/environment-066-edge-model-101/result.json": "800e89d41d61467672948e2a392c5f279e73aa98a0806d234836ce0ceffb5591",
+    "results/models-edge-100-v1/environment-100-edge-model-105/result.json": "16226245154714684695e7c6e9a58df385e371d567552a1a91cf068344812669",
+    "results/models-edge-100-v1/environment-083-edge-model-103/result.json": "e0e4732f328b12a0d36b154d84e38c2123501b0c242dd86143a6b783c13fe9a5"
+  },
+  "plot_policy": "Editable native lines/bars; all CSV curve points retained; A4 paper figure is a vector redraw of extracted post-print data, not measurement raw data.",
+  "repository_parent": "29ab74bee6e7326f74fd36f80f1911aee2fc717e",
+  "final_experiment_commit": "pending; Final sources uncommitted",
+  "simulator_revision": "d2add90b452d600cfb4859baed8e9ea633519447",
+  "speaking_seconds": 720,
+  "timing_status": "planned; no recorded rehearsal",
+  "main_slides": 10,
+  "references": 1,
+  "backups": 5,
+  "builder_sha256": "5cf41425013c6428cd22f13330fb8c3a90c2382903ad4bd4b46ff470d757ce83",
+  "content_sha256": "0c10fb32a223fd428e8b63fd8b46906d93f8cbf31c9d0a0a7398236f6142146e",
+  "pptx_sha256": "10fd733c4afddba901f7c285faf1cac89327b4487b719dc5b3a752792f331469",
+  "notes_sha256": "8a8583b86e988a3c3bf05e5c29952a5b50b8cd9e90ffb8d891bd77497a196f15"
+}

@@ -87,8 +87,12 @@ have an LLM review it, and commit the feedback.
 
 - [Assignment Information](https://github.com/bmw-ece-ntust/multimedia-wireless-network?tab=readme-ov-file#final-project--your-modification)
 - Submissions:
-  - [ ] [Final Report](path to your report.md) — problem, related work, system model, ns-3 setup, baseline, your modification, results, limitations
-  - [ ] [Flowchart + source code](path to your src/) for the modification
-  - [ ] [Results vs. baseline](path to specific section in your report)
+  - [Artifact index and published-data scope](Final/SUBMISSION.md)
+  - [ ] [Final Report](Final/report.md) — instructor-aligned English report; verified results, literature gap, costs and AI disclosure; actual reviewer responses pending
+  - [ ] [One-page Claim Sheet](Final/claim_sheet.pdf) ([editable source](Final/claim_sheet.md)) — eight required fields; evidence on slide 6; final experiment commit pending
+  - [ ] [Final Presentation PPTX](Final/Final-localization-en.pptx) / [PDF](Final/Final-localization-en.pdf) / [Speaker Notes](Final/presentation.md) — instructor template, ten content slides, 12-minute speaking plan; actual rehearsal pending
+  - [ ] [Flowchart + source code](Final/src/README.md) — simulation, covariance features, RF/MLP/residual training and verification
+  - [ ] [Results vs. baseline](Final/report.md#6-results-vs-baseline) — live RF/MLP/residual comparison report; check completion status before citing results
+  - [ ] [Edge extrapolation extension](Final/edge_report.md) — completed and verified 100-seed study, with RF/MLP/residual comparison
   - [ ] [Rehearsal Presentation](path to recording + LLM feedback)
   - [ ] [Peer Review](https://forms.gle/eGE2JJgjXpCXwqfq7)

@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "result_rows_verified": 6,
+  "local_links_checked": 38,
+  "citations_first_appearance": [
+    "1",
+    "2",
+    "3"
+  ],
+  "claim_sheet_checked": true,
+  "required_sections": 9,
+  "figures": 7,
+  "report_sha256": "5844b9179888066892410b56efde2419739e045761a5297ba24796ffcc0df53a",
+  "source_sha256": "faa5aa164b6563dd09fa79f84ce51549a1ea4caf0ce862e55d032548548bd18d"
+}

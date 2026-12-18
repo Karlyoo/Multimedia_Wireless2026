@@ -1,0 +1,207 @@
+{
+  "passed": true,
+  "pilot": false,
+  "checks": [
+    {
+      "case": "interior-025",
+      "environment": 1,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-025",
+      "environment": 25,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-025",
+      "environment": 50,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-025",
+      "environment": 75,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-025",
+      "environment": 100,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-050",
+      "environment": 1,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-050",
+      "environment": 25,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-050",
+      "environment": 50,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-050",
+      "environment": 75,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-050",
+      "environment": 100,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-075",
+      "environment": 1,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-075",
+      "environment": 25,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-075",
+      "environment": 50,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-075",
+      "environment": 75,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-075",
+      "environment": 100,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-100",
+      "environment": 1,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-100",
+      "environment": 25,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-100",
+      "environment": 50,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-100",
+      "environment": 75,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "interior-100",
+      "environment": 100,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "topedge-100",
+      "environment": 1,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "topedge-100",
+      "environment": 25,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "topedge-100",
+      "environment": 50,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "topedge-100",
+      "environment": 75,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    },
+    {
+      "case": "topedge-100",
+      "environment": 100,
+      "max_errors": {
+        "rf": 0.0,
+        "mlp": 0.0
+      }
+    }
+  ],
+  "source_sha256": "9f18fc3bbe8555c76bb1b978261fd317a0f973c94a6f06ce060cf7316bb31819"
+}

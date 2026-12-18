@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "environment": 1,
+      "split": "grouped",
+      "max_absolute_errors": {
+        "rf": 0.0,
+        "mlp": 0.0,
+        "hybrid": 0.0
+      }
+    }
+  ],
+  "source_sha256": "7e8337da93c921e0fda8ddd8d6538fdf9170638576ab3b471ee15768451fb98a",
+  "tolerance_m": 1e-05
+}

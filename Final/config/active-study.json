@@ -1,0 +1,41 @@
+{
+  "folder": "sweep-100-v1",
+  "architecture": [
+    1024,
+    256,
+    128,
+    64,
+    2
+  ],
+  "splits": [
+    "interior",
+    "topedge"
+  ],
+  "total_tasks": 500,
+  "simulation_maps": "maps-100-v1",
+  "stopped_three_split_batch": "models-small-100-v1",
+  "stopped_large_batch": "models-100-v1",
+  "validated_imported_tasks": 100,
+  "completed_interior_batch": "models-interior-100-v2",
+  "extension": "Four-point nested training-fraction sweep and frozen TopEdge",
+  "completed_conditions": {
+    "interior": 100,
+    "edge": 100
+  },
+  "results_interpretation": "Final/report.md Section6.4; Final/sweep_report.md after verification",
+  "cases": [
+    "interior-025",
+    "interior-050",
+    "interior-075",
+    "interior-100",
+    "topedge-100"
+  ],
+  "models": [
+    "rf",
+    "mlp"
+  ],
+  "reused_reference_pairs": 100,
+  "new_training_pairs": 400,
+  "simulation_seed_count": 100,
+  "status_file": "Final/results/sweep-100-v1/study-status.json"
+}

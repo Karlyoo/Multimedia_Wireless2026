@@ -1,0 +1,31 @@
+{
+  "exports": 4,
+  "observations": 132,
+  "spectrum_checks": 8,
+  "hash_checks_pass": true,
+  "repeat_pass": true,
+  "distinct_channel_runs": 3,
+  "stationary_pass": true,
+  "results": [
+    {
+      "name": "stationary-run-1",
+      "max_component_difference": 0.0,
+      "all_snapshots_identical": true
+    },
+    {
+      "name": "stationary-run-2",
+      "max_component_difference": 0.0,
+      "all_snapshots_identical": true
+    },
+    {
+      "name": "stationary-run-3",
+      "max_component_difference": 0.0,
+      "all_snapshots_identical": true
+    },
+    {
+      "name": "stationary-run-1-repeat",
+      "max_component_difference": 0.0,
+      "all_snapshots_identical": true
+    }
+  ]
+}

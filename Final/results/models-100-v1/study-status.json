@@ -1,0 +1,9 @@
+{
+  "stage": "stopped_by_user_architecture_change",
+  "completed_tasks": 12,
+  "total_tasks": 300,
+  "exit_code": 130,
+  "monitor_stopped": true,
+  "reason": "User approved compact 1024-256-128-64-2 networks; keep large results separate",
+  "replacement": "models-small-100-v1"
+}

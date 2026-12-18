@@ -1,0 +1,93 @@
+{
+  "seed": 20261109,
+  "runs": [
+    1,
+    2,
+    3
+  ],
+  "stream_start": 1,
+  "routes": [
+    "xy",
+    "yx"
+  ],
+  "snapshots_per_route": 33,
+  "time_step_s": 1,
+  "spatial_step_m": 0.05,
+  "update_period_s": 0.001,
+  "paused_velocity_m_s": [
+    0,
+    0,
+    0
+  ],
+  "start_m": [
+    1.1,
+    -0.6,
+    1.73
+  ],
+  "target_m": [
+    1.5,
+    -0.2,
+    1.73
+  ],
+  "bs_m": [
+    0,
+    0,
+    2.5
+  ],
+  "carrier_hz": 3700000000.0,
+  "tones": 100,
+  "tone_spacing_hz": 180000,
+  "bs_array": [
+    4,
+    25
+  ],
+  "scenario": "InH-OfficeMixed",
+  "condition": "LOS",
+  "binary_format": "native-endian float64 pairs real,imag; snapshot,antenna,tone order",
+  "byteorder": "little",
+  "thresholds": {
+    "covariance_relative_error_max": 0.01,
+    "similarity_min": 0.99
+  },
+  "source_sha256": "b7fe0681379dd95667f574eb01bef4720b9e6e950c76b106d5a6227e399f518d",
+  "runner_sha256": "d1bc0a240697725c5c12de9b4175ced492b3b81ec15c8bcac9e7806b5d943e64",
+  "specification_sha256": "61cf8d934eedc28d9717c97a8628be26e19234366d9b2ba415d64604dc6bfc0f",
+  "compile_command": [
+    "/usr/bin/g++-12",
+    "-B/usr/bin/",
+    "-std=c++23",
+    "-O2",
+    "-DNS3_ASSERT_ENABLE",
+    "-DNS3_LOG_ENABLE",
+    "-I/home/karl/projects/ns-3.48-nr/build/include",
+    "-I/usr/include/eigen3",
+    "/home/karl/mw2026/Multimedia_Wireless2026/Final/src/consistency-pilot.cc",
+    "-L/home/karl/projects/ns-3.48-nr/build/lib",
+    "-Wl,-rpath,/home/karl/projects/ns-3.48-nr/build/lib",
+    "-Wl,-rpath-link,/usr/lib/x86_64-linux-gnu",
+    "-lns3.48-spectrum-default",
+    "-lns3.48-propagation-default",
+    "-lns3.48-mobility-default",
+    "-lns3.48-network-default",
+    "-lns3.48-antenna-default",
+    "-lns3.48-core-default",
+    "-o",
+    "/tmp/final-consistency-301agxsa/consistency-pilot"
+  ],
+  "repo_revision": "29ab74bee6e7326f74fd36f80f1911aee2fc717e",
+  "repo_dirty": " M ../CONTEXT.md\n M ../MEMORY.md\n M ../TODO.md\n M ../docs/HANDOFF_PROMPT.md\n?? ./\n",
+  "ns3_revision": "d2add90b452d600cfb4859baed8e9ea633519447",
+  "ns3_dirty": "?? .deps/\n?? .tools/\n?? .venv/\n",
+  "ns3_channel_source_sha256": "6eb5a3fb373554ee2631e89a97a5d1671842630da25bfe34f3592c0c70a0ff3e",
+  "python": "3.10.12",
+  "numpy": "1.24.4",
+  "compiler": "g++-12 (Ubuntu 12.3.0-1ubuntu1~22.04.3) 12.3.0",
+  "library_sha256": {
+    "spectrum": "ad03b6d2a2f1ed86579653b9fa54224ee11ce8eb1bd128a88c15944197f554f7",
+    "propagation": "94952f1d39a7d8a92a6345d05e5596977268e86f55303c123f8b5557390479b1",
+    "mobility": "63866fc6d8cec2ddc2df39e01759604f68b6e90d8ff4df3b772145c1067f8e72",
+    "network": "1a7b51b6befbe75264c83ab852b7809472e719f4c8b34399a01820d8e031316c",
+    "antenna": "61d50a95d8aac466151ce01010a56b068516e95db52368e7c356945124a60bee",
+    "core": "a6db0158debf48d23f06daba1b6da9af3a8e3e5711ab69ccfcfbaf95bf2cdb18"
+  }
+}
