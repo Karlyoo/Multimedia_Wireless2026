@@ -85,25 +85,16 @@ have an LLM review it, and commit the feedback.
 
 ### Final Project — Your Modification
 
-[Assignment Information](https://github.com/bmw-ece-ntust/multimedia-wireless-network?tab=readme-ov-file#final-project--your-modification)
-
-**Final presentation:** [final_TimesNewRoman.pdf](Final/final_TimesNewRoman.pdf), 14 pages. Page 4 uses the corrected A4 ten-run mean-curve RMSE **0.1714**. Experiment code/evidence revision: [c8c1032](https://github.com/Karlyoo/Multimedia_Wireless2026/commit/c8c1032c26baff72a7c24aff0938d560d21360dd).
-
-| Submission | File and status |
-|---|---|
-| Final report | [report.md](Final/report.md), including verified results, costs and limitations; actual reviewer responses remain pending |
-| Presentation | [Final PDF](Final/final_TimesNewRoman.pdf) and [page index](Final/presentation_final.md); matching final PPTX not provided |
-| One-page claim sheet | [PDF](Final/claim_sheet.pdf) / [Markdown](Final/claim_sheet.md); published experiment revision and final-PDF slide 6 |
-| Flowchart and source code | [Source index](Final/src/README.md), [configuration/seeds](Final/config/simulation-seeds.json) and [version record](Final/config/submission-version.json) |
-| Results vs. baseline | [Report results](Final/report.md#6-results-vs-baseline), [Edge supplement](Final/edge_report.md) and [sweep/TopEdge supplement](Final/sweep_report.md) |
-| Rehearsal presentation | Actual recording and LLM feedback not yet provided |
-| Peer review | [Review form](https://forms.gle/eGE2JJgjXpCXwqfq7); submission not confirmed |
-
-Experiment figures:
-
-- [Interior CDF](Final/results/models-interior-100-v2/error-cdf.png)
-- [Edge CDF](Final/results/models-edge-100-v1/error-cdf.png)
-- [Four-point training-budget sweep](Final/results/sweep-100-v1/training-fraction-sweep.png)
-- [TopEdge geometry and CDF](Final/results/sweep-100-v1/topedge-result.png)
-
-See [artifact scope and presentation versions](Final/SUBMISSION.md) for retained originals, verification and the distinction between published result files and local raw data/weights. Earlier generated PPTX/PDF and notes are superseded drafts, not the editable source of the final presentation.
+- [Assignment Information](https://github.com/bmw-ece-ntust/multimedia-wireless-network?tab=readme-ov-file#final-project--your-modification)
+- Submissions:
+  - [ ] [Final Report](Final/report.md) — problem, related work, system model, modifications, results and limitations; reviewer responses pending
+  - [ ] [Slides](Final/final_TimesNewRoman.pdf) — corrected final PDF / [page index](Final/presentation_final.md)
+  - [ ] [One-page Claim Sheet](Final/claim_sheet.pdf) — [Markdown](Final/claim_sheet.md), experiment revision c8c1032 and slide 6 evidence
+  - [ ] [Flowchart + source code](Final/src/README.md)
+  - [ ] [Results vs. baseline](Final/report.md#6-results-vs-baseline) — [Interior CDF](Final/results/models-interior-100-v2/error-cdf.png) / [Edge CDF](Final/results/models-edge-100-v1/error-cdf.png)
+  - [ ] [Edge extrapolation study](Final/edge_report.md) — 100 paired seeds, RF / MLP / residual hybrid
+  - [ ] [Training-fraction sweep and TopEdge](Final/sweep_report.md) — [four-point sweep](Final/results/sweep-100-v1/training-fraction-sweep.png) / [TopEdge geometry and CDF](Final/results/sweep-100-v1/topedge-result.png)
+  - [ ] [Configuration and seeds](Final/config/simulation-seeds.json) — [version record](Final/config/submission-version.json)
+  - [ ] [Artifact index and presentation versions](Final/SUBMISSION.md) — final PDF and superseded drafts; matching final PPTX not provided
+  - [ ] Rehearsal Presentation — recording and LLM feedback pending
+  - [ ] [Peer Review](https://forms.gle/eGE2JJgjXpCXwqfq7)

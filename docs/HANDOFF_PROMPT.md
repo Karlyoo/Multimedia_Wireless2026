@@ -1,13 +1,13 @@
 # Live Handoff
 
 Updated:2026-12-21 (Asia/Taipei).
-Status:Published experiment complete; final-PDF selection, stale-version-label fixes and authorized page4 RMSE correction completed locally. User explicitly authorized commit/push of this document/PDF update and a revised root README. The document revision is resolved from Git separately from experimentc8c1032.
+Status:Experiment revisionc8c1032 and corrected-PDF/document revisionc8b9eb3 were successfully pushed. Current batch only normalizes Final README to A1–A4 checklist style plus memory/handoff. User explicitly authorized commit/push; no experiment or PDF changes.
 
 ## Baseline and Dirty State
 
-Repo /home/karl/mw2026/Multimedia_Wireless2026, existing main. HEAD and recorded origin/main c8c1032c26baff72a7c24aff0938d560d21360dd,2026-12-18 13:12:51 +0800. This is the actual published experiment source/evidence revision, not a parent standing in for uncommitted experiment code.
+Repo /home/karl/mw2026/Multimedia_Wireless2026, existing main. Current pre-commit baseline HEAD/origin/main c8b9eb30bc439f77a6da83c9967bbfcec7814bf7,2026-12-21 14:56:36 +0800. This includes the corrected final PDF and version records. Fixed experiment-code/evidence revision remainsc8c1032c26baff72a7c24aff0938d560d21360dd.
 
-Dirty work is2026-12-21 document/version/validation updates: PRD, report source/output, claim-sheet source/MD/PDF/provenance, source README, submission index/root README, context/tasks/memory/handoff and validators. New: final_TimesNewRoman.pdf, config/submission-version.json, presentation_final.md, src/final_presentation.py, results/presentation/final-pdf-validation.json and README. No experiment/source/model changes. User now explicitly authorizes commit/push of these documents and the README update on main. Do not create branches or alter experiment artifacts.
+Dirty work:README checklist formatting, appended MEMORY.md and refreshed handoff only. Final entries now use the same Assignment Information/Submissions/checkbox list as A1–A4. Sixteen local links exist; whitespace check passed. Prior corrected PDF, claim sheet, report and validations are committed inc8b9eb3. Commit/push explicitly authorized on existing main; no branches/worktrees.
 
 External ns-3 /home/karl/projects/ns-3.48-nr revision d2add90b452d600cfb4859baed8e9ea633519447; unchanged. Previous local status showed preexisting .deps/.tools/.venv only. No new simulation/training.
 
@@ -58,3 +58,7 @@ No auto-commit/push without applicable explicit instruction, new branches/worktr
 ## Current Publication Batch
 
 Root README now provides the canonical corrected final PDF, report, claim sheet, source/seeds/version record, and direct Interior/Edge CDF plus sweep/TopEdge links. Rehearsal/reviewer/final-PPTX gaps remain explicit. Metadata uses a Git revision lookup instead of stale not-yet-uploaded text or a self-referential future hash. Remote main fetched successfully and matches baselinec8c1032 before commit; never force-push. Report and final-PDF checks passed, including41 links, fixed experiment version, corrected RMSE0.1714 and saved14-page render-comparison proof. Source PDF backup and experiment artifacts remain intact.
+
+## Latest README Follow-up
+
+Published document revisionc8b9eb3 remains the source for the corrected final PDF and report. This follow-up removes the Final table and restores assignment-style checkbox bullets while retaining canonical artifact/result links and honest pending statuses. No report/PDF/model regeneration required. Next phase remains rehearsal/reviewer answers/matching final PPTX, not new experiments.
