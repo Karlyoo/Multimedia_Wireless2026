@@ -18,7 +18,10 @@ def main():
     assert json.loads((folder / 'validation.json').read_text())['formal_complete']
     models = summary['summaries'][0]['models']
     rf, mlp = [models[name]['mean']['mean'] for name in ['rf', 'mlp']]
-    parent = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=ROOT, text=True).strip()
+    version = json.loads((ROOT / 'config/submission-version.json').read_text())
+    revision = version['experiment_commit']
+    presentation = version['final_presentation']
+    assert sha(ROOT / presentation['path']) == presentation['sha256']
     source = ROOT / 'src/train-models.py'
     code = source.read_text().splitlines()
     neural_line = next(i for i, line in enumerate(code, 1) if line.startswith('def network('))
@@ -27,15 +30,15 @@ def main():
         ('CLAIM', f'Under noiseless LOS Edge holdout, replacing RF with a compact MLP reduces mean error from {rf:.4f} to {mlp:.4f} m, partly because RF averages are bounded by training coordinates.'),
         ('PROBLEM', 'Fingerprint localization must predict withheld positions without collecting training labels there. Edge tests the rightmost 20% of this static simulation map.'),
         ('METRIC', 'e(s,p) = sqrt((x_hat-x)^2 + (y_hat-y)^2), in metres. Average over 234 Edge test positions, then 100 environments; SD is across environment means. Also report RMSE, P90 and paired differences.'),
-        ('BASELINE', f'Tian et al., IEEE TMLCN 2, 19-33 (2024), DOI 10.1109/TMLCN.2023.3334712, Figure 7; own A4 correlation reproduction accepted according to the student. Final positioning baseline: RF, 100 trees/depth 12. ns-3 revision d2add90b452d600cfb4859baed8e9ea633519447. Repository parent {parent}; Final code is UNCOMMITTED, final experiment commit pending.'),
+        ('BASELINE', f'Tian et al., IEEE TMLCN 2, 19-33 (2024), DOI 10.1109/TMLCN.2023.3334712, Figure 7; own A4 correlation reproduction accepted according to the student. Positioning baseline: RF, 100 trees/depth 12. ns-3 revision d2add90b452d600cfb4859baed8e9ea633519447. Published experiment commit: {revision} (2026-12-18).'),
         ('CHANGE', f'Final/src/train-models.py:{neural_line} defines the direct MLP 1024>256>128>64>2 (303,682 parameters); line {rf_line} defines RF. Same features, seeds and partitions; training-only scaling. The evaluated RF-plus-residual variant did not yield a robust gain.'),
-        ('EVIDENCE', 'Slide 6, Final/Final-localization-en.pptx and PDF: editable mean-error bars produced by Final/src/build-presentation.py from Final/results/models-edge-100-v1/summary.json; validation.json verifies the runs. Error CDF is supplementary. Seeds: Final/config/simulation-seeds.json, 100 paired channel seeds. Four-point sweep and frozen TopEdge: Final/results/sweep-100-v1/. Artifact hashes: Final/results/claim-sheet-generation.json.'),
+        ('EVIDENCE', 'Slide 6, Final/final_TimesNewRoman.pdf: Interior/Edge mean-error bars use the verified model summaries. The final chart authoring source was not provided. Supporting CDFs were produced by Final/src/analyze-results.py. Seeds: Final/config/simulation-seeds.json, 100 paired channel seeds. Sweep/TopEdge: Final/results/sweep-100-v1/. PDF/source hashes: Final/results/claim-sheet-generation.json.'),
         ('LIMIT', 'Only the declared noiseless LOS statistical surrogate; not measured SRS or validated fixed-scatterer geometry. RF training xmax 4.3 m vs test 4.5-5.3 m gives a 0.600 m mean-error lower bound, a partial explanation. Sweep is nonmonotonic; fixed epochs confound data budget with optimizer updates.'),
-        ('AI USE', 'Codex/ChatGPT assisted code, authorized local runs, plots and writing. Student selected scope/budget/conditions and reviewed results. Automated checks recomputed features/metrics, audited splits/OOF/hashes and reloaded checkpoints. Student personally ran validate-report.py and supplied PASS output for numerical rows, links, citations and hashes; this checked report consistency without retraining. Student must explain the scripts. Slides are prepared; actual rehearsal, reviewer replies and publication remain pending.'),
+        ('AI USE', 'Codex/ChatGPT assisted code, authorized local runs, plots and writing. Student selected scope/budget/conditions, reviewed results and supplied the final PDF. Checks recomputed features/metrics, audited splits/OOF/hashes and reloaded checkpoints. Student personally ran validate-report.py and supplied PASS output; this checked report consistency without retraining. Code/evidence published; actual rehearsal and reviewer replies remain pending.'),
     ]
     assert len(rows[0][1].split()) <= 40
     title = 'Final Project Claim Sheet | Ping-Yu Hsieh (M11502203)'
-    status = 'Reviewable local draft, 2026-12-18. Slide 6 is prepared; final experiment commit pending.'
+    status = f'Updated 2026-12-21. Published experiment: {revision[:7]}; final PDF evidence: slide 6.'
     (ROOT / 'claim_sheet.md').write_text('# ' + title + '\n\n' + status + '\n\n' +
         '\n\n'.join(f'**{name}**\n\n{value}' for name, value in rows) + '\n')
     body = ParagraphStyle('body', fontName='Helvetica', fontSize=9, leading=11)
@@ -62,9 +65,10 @@ def main():
              'results/models-edge-100-v1/summary.json', 'results/models-edge-100-v1/configuration.json',
              'results/sweep-100-v1/protocol.json', 'results/sweep-100-v1/summary.json',
              'results/sweep-100-v1/training-fraction-sweep.png',
-             'results/sweep-100-v1/topedge-result.png', 'claim_sheet.md', 'claim_sheet.pdf']
+             'results/sweep-100-v1/topedge-result.png', 'config/submission-version.json',
+             presentation['path'], 'claim_sheet.md', 'claim_sheet.pdf']
     save(ROOT / 'results/claim-sheet-generation.json', dict(passed=True, pages=1,
-         repository_parent=parent, final_experiment_commit='pending; Final sources uncommitted',
+         final_experiment_commit=revision, final_presentation=presentation['path'],
          fields=[name for name, value in rows], source_line_anchors=dict(mlp=neural_line, rf=rf_line),
          sha256={path: sha(ROOT / path) for path in files}))
     print('PASS claim sheet: eight fields, one PDF page, canonical Edge means and artifact hashes')

@@ -1,0 +1,52 @@
+{
+  "experiment_commit": "c8c1032c26baff72a7c24aff0938d560d21360dd",
+  "experiment_published_date": "2026-12-18",
+  "experiment_publication_evidence": "Successful origin/main push recorded in prior session; local origin/main resolves to this revision.",
+  "final_presentation": {
+    "path": "final_TimesNewRoman.pdf",
+    "sha256": "aac0c07d8cabb3239335ef32e56e611cf80264121b9984bb6b9ece682d2fc68f",
+    "provided_date": "2026-12-21",
+    "source_filename": "final_TimesNewRoman.pdf",
+    "pages": 14,
+    "content_pages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    "references_page": 11,
+    "backup_pages": [
+      12,
+      13,
+      14
+    ],
+    "main_result_page": 6,
+    "matching_pptx_provided": false,
+    "source_sha256": "75ca9a2b606418efc7cbc68bec91f3a8689dfe3edcce8b2e66137467807eecb3",
+    "original_path": "reference/final_TimesNewRoman-original.pdf",
+    "correction": {
+      "page": 4,
+      "old": "0.2670",
+      "new": "0.1714",
+      "date": "2026-12-21",
+      "reason": "A4 ten-run LOS mean-curve RMSE; single-run1 RMSE was previously annotated",
+      "method": "Incremental replacement of content stream33; original font, geometry and all other objects unchanged"
+    }
+  },
+  "superseded_drafts": [
+    "Final-localization-en.pptx",
+    "Final-localization-en.pdf",
+    "presentation.md"
+  ],
+  "document_update_status": "Versioned document update set dated 2026-12-21; resolve its commit with git log -1 -- Final/config/submission-version.json",
+  "rehearsal_status": "Actual recording and LLM feedback not provided",
+  "peer_review_status": "Actual questions and responses not provided",
+  "talk_date": null,
+  "document_updated_date": "2026-12-21"
+}

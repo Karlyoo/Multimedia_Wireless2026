@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "artifact": "final_TimesNewRoman.pdf",
+  "pdf_sha256": "aac0c07d8cabb3239335ef32e56e611cf80264121b9984bb6b9ece682d2fc68f",
+  "pages": 14,
+  "content_pages": 10,
+  "references_page": 11,
+  "backup_pages": [
+    12,
+    13,
+    14
+  ],
+  "main_result_page": 6,
+  "experiment_commit": "c8c1032c26baff72a7c24aff0938d560d21360dd",
+  "original_pdf_preserved_as_backup": true,
+  "canonical_pdf_corrected": true,
+  "matching_pptx_provided": false,
+  "a4_mean_curve_rmse_recomputed": 0.1714285334712228,
+  "checked_scope": "PDF identity, page/slide references, printed experiment revision, primary/TopEdge numeric text; page6 chart visually checked against summaries",
+  "not_checked": [
+    "Word/font limits and layout compliance of the imported PDF",
+    "Independent verification of newly added Hsieh manuscript claims",
+    "Actual rehearsal and 48-hour deadline compliance"
+  ],
+  "resolved_correction": "Page4 annotation corrected from single-run0.2670 to ten-run mean-curve0.1714; all other page text and pixels unchanged.",
+  "source_sha256": "ff018706cc4e765af36e5a47b1c672eef8ec0c066c42675551b4b83a2d0c8fe1"
+}

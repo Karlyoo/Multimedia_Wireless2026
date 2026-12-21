@@ -28,6 +28,12 @@ def main():
     sheet = json.loads((ROOT / 'results/claim-sheet-generation.json').read_text())
     assert sheet['passed'] and sheet['pages'] == 1
     assert sheet['fields'] == ['CLAIM', 'PROBLEM', 'METRIC', 'BASELINE', 'CHANGE', 'EVIDENCE', 'LIMIT', 'AI USE']
+    version = json.loads((ROOT / 'config/submission-version.json').read_text())
+    assert sheet['final_experiment_commit'] == version['experiment_commit']
+    assert version['experiment_commit'][:7] in text
+    assert version['final_presentation']['path'] in text
+    assert not re.search(r'Final sources are uncommitted|publication is not completed|final experiment commit hash remains pending', text)
+    assert 'UNCOMMITTED' not in (ROOT / 'claim_sheet.md').read_text()
     for name, expected in sheet['sha256'].items():
         assert sha(ROOT / name) == expected, name
     section = text.split('## 6. Results vs. Baseline')[1].split('### 6.1')[0]

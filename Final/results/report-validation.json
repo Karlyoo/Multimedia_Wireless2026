@@ -1,7 +1,7 @@
 {
   "passed": true,
   "result_rows_verified": 6,
-  "local_links_checked": 38,
+  "local_links_checked": 41,
   "citations_first_appearance": [
     "1",
     "2",
@@ -10,6 +10,6 @@
   "claim_sheet_checked": true,
   "required_sections": 9,
   "figures": 7,
-  "report_sha256": "5844b9179888066892410b56efde2419739e045761a5297ba24796ffcc0df53a",
-  "source_sha256": "faa5aa164b6563dd09fa79f84ce51549a1ea4caf0ce862e55d032548548bd18d"
+  "report_sha256": "7a2150a3eff812d8746678f40659d70bb4167e5e45d4eb58b6e8903d31c4f8e1",
+  "source_sha256": "0e683cf7dc317d241fd6c396d29be61a8b9429ff095544e8e03670eb02ba605b"
 }

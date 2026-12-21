@@ -2,10 +2,12 @@
 
 **Final Project, Multimedia Wireless Networks (ET5907701)**  
 **Student:** Ping-Yu Hsieh (Karl), M11502203, NTUST  
-**Report date:** 2026-12-18 (Asia/Taipei)  
+**Report revision date:** 2026-12-21 (Asia/Taipei)  
 **Status:** Both 100-seed studies completed; numerical and checkpoint verification passed.
 
 @@EXTENSION_STATUS@@
+
+**Published experiment revision:** [c8c1032](https://github.com/Karlyoo/Multimedia_Wireless2026/commit/c8c1032c26baff72a7c24aff0938d560d21360dd), pushed to `main` on 2026-12-18. The [student-supplied final presentation](final_TimesNewRoman.pdf) was received on 2026-12-21. These document updates retain that experiment-code version; they do not denote new simulations or model fitting.
 
 **Primary claim:** Under noiseless LOS Edge holdout, replacing RF with a compact MLP reduces mean error from 0.8412 to 0.2642 m, partly because RF averages are bounded by training coordinates.
 
@@ -300,13 +302,13 @@ The course handout asks the advanced path for an A4 baseline, a table of gaps in
 | At least four points | 25/50/75/100% training budgets, fixed Interior validation/test/buffer; Section 6.4 |
 | Condition not used in design | Frozen TopEdge policy, same maps and model settings; Section 6.4. This is not a new measured room. |
 | Gain and cost | Errors in Section 6; fitting time, inference latency and artifact size in Section 7, with measurement caveats |
-| One-page claim sheet | Accompanying Markdown/PDF; actual evidence is on slide 6; final experiment commit hash remains pending |
-| 12-minute talk plus 8-minute Q&A | [PPTX](Final-localization-en.pptx), [PDF](Final-localization-en.pdf) and [speaker notes](presentation.md) prepared: ten content slides, one references slide and five backups. Speaking-time plan is 12:00; actual rehearsal timing is unmeasured. |
-| PPTX/PDF, code/config/seeds/commit pushed 48 hours before talk | Local scripts/configurations/seeds exist; Final sources are uncommitted and publication is not completed. Talk date was not supplied. |
+| One-page claim sheet | Accompanying Markdown/PDF records published experiment commit c8c1032; main-result evidence is on final-PDF slide 6 |
+| 12-minute talk plus 8-minute Q&A | [Final PDF](final_TimesNewRoman.pdf): ten content pages, references on page 11 and three backups on pages 12–14. Actual rehearsal timing is unmeasured. The [old PPTX](Final-localization-en.pptx), [old PDF](Final-localization-en.pdf) and [old speaker notes](presentation.md) are superseded drafts; no matching final PPTX was supplied. |
+| PPTX/PDF, code/config/seeds/commit pushed 48 hours before talk | Experiment code, configuration, seeds and evidence were pushed on 2026-12-18 as c8c1032. Final PDF supplied on 2026-12-21; its matching PPTX is not available. Talk date is unknown, so 48-hour compliance is unverified. See [version record](config/submission-version.json) for the document-revision lookup. |
 | Rehearsal recording and LLM feedback | Actual recording and feedback are not supplied; no rehearsal completion is claimed |
 | Responses to both peer reviewers | Questions not supplied; Section 8.3 remains pending |
 
-The report and claim sheet are reviewable local drafts. Their existence does not establish that the final submission, presentation or peer review is complete.
+The experiment has a published code/evidence revision, and the final PDF has been identified explicitly. This does not establish completion of the outstanding final-PPTX, rehearsal or peer-review requirements.
 
 ### 8.3 Responses to the two assigned reviewers
 
@@ -320,7 +322,7 @@ These entries must be replaced with the actual assigned questions and evidence-b
 
 The project connects A3's spatial-generalization proposal and A4's channel-statistic experiments to a completed two-dimensional localization study. @@CONCLUSION_RESULTS@@ The RF-plus-residual-MLP extension does not provide a robust improvement and is retained as a negative result. The evidence supports model replacement within the declared statistical simulation, while its physical realism and real-SRS transfer remain open.
 
-The final report, flowchart/source and baseline comparisons are available, and the A4 baseline role was accepted by the instructor as confirmed by the student. The Final presentation PPTX/PDF and speaker notes are prepared. Actual rehearsal recording/feedback, peer review and remaining submission requirements are not claimed complete here.
+The final report, flowchart/source and baseline comparisons are available, and the A4 baseline role was accepted by the instructor as confirmed by the student. The final presentation is the student-supplied final_TimesNewRoman.pdf; the earlier generated PPTX/PDF and speaker notes are superseded. Actual rehearsal recording/feedback, peer review and remaining submission requirements are not claimed complete here.
 
 ## References
 

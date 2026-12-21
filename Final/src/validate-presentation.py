@@ -10,6 +10,7 @@ from lxml import etree as E
 
 from experiment_common import ROOT, save, sha
 from presentation_content import slides
+from final_presentation import validate_final
 
 NS = dict(a='http://schemas.openxmlformats.org/drawingml/2006/main',
           p='http://schemas.openxmlformats.org/presentationml/2006/main',
@@ -129,4 +130,7 @@ def main():
 
 
 if __name__ == '__main__':
-    main()
+    if (ROOT / 'config/submission-version.json').exists():
+        validate_final()
+    else:
+        main()

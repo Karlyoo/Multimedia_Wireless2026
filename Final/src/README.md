@@ -90,7 +90,7 @@ env OPENBLAS_NUM_THREADS=1 MPLCONFIGDIR=/tmp/final-mpl python3 Final/src/analyze
 
 The complete main report uses report_template.md for prose and render-final-report.py for verified data tables. write-report.py invokes the renderer when both studies pass and keeps edge_report.md as a supplement. Edit the template for main-report prose changes, regenerate with the documented report command, then run python3 Final/src/validate-report.py. The standalone spatial-split figure can be regenerated with plot-report-splits.py; none of these commands retrains a model.
 
-The instructor-aligned report adds the single claim, opened-paper gap table, attributed A4 side-by-side comparison, AI roles and actual submission status. Reviewer questions remain pending. build-claim-sheet.py reads the verified Edge summary, derives source line anchors, and produces [claim_sheet.md](../claim_sheet.md) and [claim_sheet.pdf](../claim_sheet.pdf). It checks all eight required fields and one PDF page; results/claim-sheet-generation.json records hashes and explicitly marks the final experiment commit pending. After changing source or evidence, regenerate the sheet before report validation:
+The instructor-aligned report adds the single claim, opened-paper gap table, attributed A4 side-by-side comparison, AI roles and actual submission status. Reviewer questions remain pending. build-claim-sheet.py reads the verified Edge summary, derives source line anchors, and produces [claim_sheet.md](../claim_sheet.md) and [claim_sheet.pdf](../claim_sheet.pdf). It checks all eight required fields and one PDF page; results/claim-sheet-generation.json records hashes and the published experiment revision from config/submission-version.json. After changing source or evidence, regenerate the sheet before report validation:
 
 ```bash
 python3 Final/src/build-claim-sheet.py
@@ -98,21 +98,19 @@ env OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 Final/src/write-report.py -
 python3 Final/src/validate-report.py
 ```
 
-Report validation checks six primary numerical rows, 38 local links, ordered references, required report/claim-sheet fields and recorded hashes. It is not an instructor acceptance decision. The one-page sheet was also inspected visually. Final sources remain uncommitted; the repository parent hash is not the final experiment commit. Slides are prepared; actual rehearsal, reviewer responses and authorized publication remain separate.
+Report validation checks six primary numerical rows, 41 local links, ordered references, required report/claim-sheet fields and recorded hashes. It is not an instructor acceptance decision. The one-page sheet was also inspected visually. Experiment source/evidence was published on 2026-12-18 as c8c1032. The final PDF was supplied on 2026-12-21; current document edits are local. Actual rehearsal, reviewer responses and a matching final PPTX remain outstanding.
 
 ## Final presentation
 
-[PPTX](../Final-localization-en.pptx), [PDF](../Final-localization-en.pdf) and [speaker notes](../presentation.md) follow the supplied instructor template's Advanced sequence. Ten content slides use 26–37 words each, including native chart labels; displayed editable text is at least 24 pt. One references slide and five backups are untimed. English speaker notes with Chinese delivery cues are embedded and exported to Markdown. Twelve minutes is the speaking plan, with eight minutes Q&A separately; no real rehearsal is claimed.
-
-`presentation_content.py` holds narration, timings and source links. `build-presentation.py` reads the preserved template at reference/slide-template.pptx, retains its theme/dimensions, removes guide/basic/check placeholders and constructs editable native shapes and plots. The paper Figure 7 panel is a labelled vector redraw of the recorded post-print extraction, not raw measurements; the original crop/provenance remain in A4. Its neighbouring panel uses preselected A4 run1, with matching limits. Final plot bars/SD/sweep use canonical verified summaries. Costs derive from the 100 Edge result files, with component/timing caveats. No plotting step fits a model.
+Use [final_TimesNewRoman.pdf](../final_TimesNewRoman.pdf), the student-supplied final version, and [its page index](../presentation_final.md). It has14 pages:10 content,1 references and3 backups. Main-result evidence remains on page6; the printed experiment revision is c8c1032. The original is preserved under reference/; the canonical PDF has the authorized page4 RMSE correction0.2670→0.1714, with before/after hashes in config/submission-version.json. No matching final PPTX was supplied.
 
 ```bash
-env OPENBLAS_NUM_THREADS=1 python3 Final/src/build-presentation.py
-libreoffice -env:UserInstallation=file:///tmp/final-slides-lo --headless --convert-to pdf --outdir Final Final/Final-localization-en.pptx
 env OPENBLAS_NUM_THREADS=1 python3 Final/src/validate-presentation.py
 ```
 
-`results/presentation/source-map.json` records template/script/input hashes, each slide's sources, word counts and timings. `validate-presentation.py` checks slide order/counts, editable fonts/words/bounds, package relationships, notes, source hashes, numerical/cost values, A4 RMSE recomputation and rendered PDF word bounds. PDF visual review additionally checks internal layout and legibility. If report or source inputs change, regenerate the deck/source map and re-export PDF before validation. Final commit hash and publication remain pending; source hashes do not replace the instructor's requested final commit.
+The entry point now uses final_presentation.py to validate the canonical final PDF's hash, page references, experiment revision and main/TopEdge numerical text. It does not apply the old editable-deck font/word-count claims to the imported PDF. results/presentation/final-pdf-validation.json records checks and their limits. Actual rehearsal remains unmeasured; the page4 A4 annotation is corrected and verified in presentation_final.md. correct-final-pdf.py reproduces the single embedded-text replacement and all14 page pixel/text comparisons without changing fonts, figures or other pages.
+
+The earlier [PPTX](../Final-localization-en.pptx), [PDF](../Final-localization-en.pdf) and [notes](../presentation.md) are superseded drafts. presentation_content.py/build-presentation.py and the old source-map.json/validation.json describe that earlier16-page template-generated deck, not the final PDF. Rebuilding that draft cannot recreate the student's final slides. Preserve these historical files without presenting their status labels or validation as current final-submission evidence.
 
 Formal commands already launched; do not run another copy against existing output directories:
 

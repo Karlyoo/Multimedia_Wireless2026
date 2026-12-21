@@ -35,9 +35,12 @@ Course: Multimedia Wireless Networks (ET5907701), NTUST. Student: Ping-Yu Hsieh,
 | Final/results/models-100-v1/ | Stopped large-network batch, 12 completed exploratory tasks; preserved separately |
 | Final/report.md | Complete English final report: abstract, nine chapters, A3/A4 continuity, both spatial studies and limitations |
 | Final/src/report_template.md | Main report prose source; render-final-report.py fills verified data tables |
-| Final/results/report-validation.json | Six numerical rows, 38 local links, three-reference order and generation/claim-sheet hash checks |
-| Final/claim_sheet.md and Final/claim_sheet.pdf | Instructor's eight-field one-page claim sheet; evidence on slide6, final experiment commit pending |
-| Final/Final-localization-en.pptx and .pdf | Instructor template Advanced sequence: 10 content, 1 references, 5 backup slides; 12-minute speaking plan, not a recorded rehearsal |
+| Final/results/report-validation.json | Six numerical rows, 41 local links, three-reference order and generation/claim-sheet hash checks |
+| Final/claim_sheet.md and Final/claim_sheet.pdf | Instructor's eight-field one-page claim sheet; final-PDF slide6, published experiment c8c1032 |
+| Final/final_TimesNewRoman.pdf | Student-supplied final presentation received2026-12-21;14 pages, main evidence page6, references11, backups12–14; authorized page4 RMSE correction to0.1714; original retained under reference/ |
+| Final/config/submission-version.json | Fixed published experiment revision c8c1032, final-PDF hash/page mapping and separate document-revision lookup |
+| Final/presentation_final.md | Actual final-page index and version/validation caveats; no matching final PPTX supplied |
+| Final/Final-localization-en.pptx and .pdf | Superseded generated drafts; do not present them as a matching source for the final PDF |
 | Final/presentation.md | English speaker notes, Chinese delivery cues, planned timing and sources; also embedded in PPTX |
 | Final/src/presentation_content.py, build-presentation.py, validate-presentation.py | Template-based native editable slides/charts; source/hash/word/font/metric/PDF validation |
 | Final/src/build-claim-sheet.py | Derives sheet from canonical Edge summary and source anchors; records evidence hashes and checks one PDF page |
@@ -67,4 +70,4 @@ User now authorized four Interior training fractions (25/50/75/100% of 754, coun
 
 ## Repository publication
 
-User authorized committing and pushing the existing main branch. Final/SUBMISSION.md indexes the canonical report/CDFs and documents the published subset. Scoped .gitignore keeps raw channels, map/feature arrays, trained estimators/weights and caches local; small prediction/split NPZ files are included. Final CSVs have -text attributes to preserve bytes. Further slide redesign was cancelled; retain the current deck and existing result figures. Version-label finalization, rehearsal and reviewer answers remain separate.
+User authorized committing and pushing the existing main branch. Final/SUBMISSION.md indexes the canonical report/CDFs and documents the published subset. Scoped .gitignore keeps raw channels, map/feature arrays, trained estimators/weights and caches local; small prediction/split NPZ files are included. Final CSVs have -text attributes to preserve bytes. Further slide redesign was cancelled; retain the current deck and existing result figures. Experiment version labels now identify published c8c1032. The student supplied final_TimesNewRoman.pdf on2026-12-21; it is canonical, with the subsequently authorized page4 RMSE correction0.2670→0.1714. All other page text/pixels are unchanged; original is retained under reference/. User authorized publication of the corrected final PDF and document update; root README now indexes canonical artifacts and result figures. The document revision is resolved from Git separately from experimentc8c1032. Matching final PPTX, rehearsal and reviewer answers remain outstanding.

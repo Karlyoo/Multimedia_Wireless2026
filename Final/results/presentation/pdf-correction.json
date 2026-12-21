@@ -1,0 +1,46 @@
+{
+  "passed": true,
+  "original_pdf_sha256": "75ca9a2b606418efc7cbc68bec91f3a8689dfe3edcce8b2e66137467807eecb3",
+  "corrected_pdf_sha256": "aac0c07d8cabb3239335ef32e56e611cf80264121b9984bb6b9ece682d2fc68f",
+  "page": 4,
+  "content_stream_object": 33,
+  "old": "0.2670",
+  "new": "0.1714",
+  "original_bytes_retained_as_prefix": true,
+  "original_content_sha256": "9cc3d33c5bdf9eab7d8985534c55cdc11b420b24827d825804f136c540dd3af5",
+  "corrected_content_sha256": "dfa3ec132d9abc2c9cef850c24299d31857f2f3d1de91a9aba744d633c8bdd08",
+  "single_encoded_text_replacement": true,
+  "all_other_page_text_unchanged": true,
+  "render_dpi": 72,
+  "unchanged_render_pages": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "page4_changed_pixel_bbox": [
+    827,
+    158,
+    875,
+    176
+  ],
+  "original_word_bbox_pdf_points": [
+    809.304026,
+    159.047998,
+    875.304028,
+    180.839998
+  ],
+  "bbox_render_rounding_margin_pixels": 2,
+  "page4_difference_confined_to_original_numeral_bbox": true,
+  "all_other_render_pixels_unchanged": true,
+  "source_sha256": "f63cde574adff2c87886ebaf34a2e99c0e6630a373e9b1016f3fe5bb97b8b58a"
+}
