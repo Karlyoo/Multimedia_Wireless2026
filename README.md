@@ -96,5 +96,5 @@ have an LLM review it, and commit the feedback.
   - [ ] [Training-fraction sweep and TopEdge](Final/sweep_report.md) — [four-point sweep](Final/results/sweep-100-v1/training-fraction-sweep.png) / [TopEdge geometry and CDF](Final/results/sweep-100-v1/topedge-result.png)
   - [ ] [Configuration and seeds](Final/config/simulation-seeds.json) — [version record](Final/config/submission-version.json)
   - [ ] [Artifact index and presentation versions](Final/SUBMISSION.md) — final PDF and superseded drafts; matching final PPTX not provided
-  - [ ] Rehearsal Presentation — recording and LLM feedback pending
+  - [ ] [Rehearsal Presentation — recording and LLM feedback](https://drive.google.com/drive/u/0/folders/1QVXJ-j9KgvRqX4X0b7ZVU5MUjwy2Q4pq)
   - [ ] [Peer Review](https://forms.gle/eGE2JJgjXpCXwqfq7)
